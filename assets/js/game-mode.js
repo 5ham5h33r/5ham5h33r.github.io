@@ -242,16 +242,16 @@ class PortfolioGame {
           </div>
           <div class="info-panel-content">
             <h3>Welcome to my World!</h3>
-            <p>I'm Shamsheer Abdul Rahiman, a Data Scientist and ML Engineer with extensive experience in building production-grade AI/ML systems at ION Group, a global leader in FinTech solutions.</p>
+            <p>I'm Shamsheer Abdul Rahiman, an AI Research Intern at Centific and previously a Data Scientist and ML Engineer at ION Group.</p>
             
             <h3>📍 Current Status</h3>
-            <p>🎓 Pursuing MS in Computer Science at USC</p>
+            <p>🎓 MS Computer Science at USC (expected May 2027)</p>
             <p>📧 shamsheerkhalid99@gmail.com</p>
             <p>📱 +1 (213) 301-7940</p>
             <p>📍 Los Angeles, California</p>
             
             <h3>🎯 Specialization</h3>
-            <p>Developing innovative solutions including lead scoring systems, agentic AI frameworks, automated risk flagging, and sentiment analysis with strong foundation in PySpark, LLMs, and cloud technologies.</p>
+            <p>I build AI systems and evaluation pipelines for real-time voice, LLM applications, and production machine learning.</p>
           </div>
           <div class="info-panel-footer">
             <button class="close-panel" onclick="event.stopPropagation(); game.closeInfo(); return false;">★ PRESS E TO CLOSE ★</button>
@@ -266,13 +266,13 @@ class PortfolioGame {
           </div>
           <div class="info-panel-content">
             <h3>💻 Programming Languages</h3>
-            <p>Python • Java • C • C++ • R • SQL • HTML • CSS • JavaScript</p>
+            <p>Python • Java • Kotlin • C • C++ • R • SQL • HTML • CSS • JavaScript</p>
             
             <h3>🤖 Data Science & ML</h3>
-            <p>PySpark • TensorFlow • PyTorch • Scikit-learn • Pandas • Keras • LangChain • NLP • Deep Learning • Computer Vision • LLMs</p>
+            <p>PySpark • TensorFlow • PyTorch • Scikit-learn • Pandas • Keras • LangChain • RAG • LLM Evaluation • NLP • Deep Learning • Computer Vision • LLMs</p>
             
             <h3>☁️ Cloud & Big Data</h3>
-            <p>Azure • Databricks • Spark • Hadoop • MongoDB • REST APIs • MLFlow</p>
+            <p>Azure • Google Cloud • Databricks • Unity Catalog • Spark • Hadoop • MongoDB • REST APIs • MLflow • CI/CD</p>
             
             <h3>🛠️ Tools & Frameworks</h3>
             <p>Flask • Django • Streamlit • Tableau • Power BI • Git • Docker • Kubernetes</p>
@@ -289,6 +289,9 @@ class PortfolioGame {
             <h2>💼 LEVEL PROGRESS</h2>
           </div>
           <div class="info-panel-content">
+            <h3>🏢 Centific</h3>
+            <p><strong>AI Research Intern</strong></p>
+
             <h3>🏢 ION Group (Jan 2024 - Jul 2025)</h3>
             <p><strong>Data Scientist / Software Engineer (ML/AI)</strong></p>
             <ul>
@@ -321,17 +324,17 @@ class PortfolioGame {
             <h2>🎮 ACHIEVEMENTS UNLOCKED!</h2>
           </div>
           <div class="info-panel-content">
-            <h3>🎤 Dysarthria Detection</h3>
-            <p>CNN+LSTM model with 91% accuracy for speech defect detection. Built real-time Streamlit app with integrated Speech-To-Text (Whisper) and Text-To-Speech pipelines.</p>
-            
-            <h3>📚 Book-Bae</h3>
-            <p>Full-stack Django platform integrated with Google Play Books API. Personalized recommendations for 5K+ books, deployed on Azure with responsive UX.</p>
-            
-            <h3>🎌 Anime Recommendation System</h3>
-            <p>Hybrid recommender combining collaborative and content-based filtering. Packaged as PyPi library, handling 10K+ anime entries.</p>
-            
-            <h3>🎯 More Achievements</h3>
-            <p>Checkers AI with minimax algorithm • CodeBreaker Android puzzle game • Treasure Hunter adventure • Alien Invasion arcade shooter</p>
+            <h3>GiveMeVoice</h3>
+            <p>A phone agent with live transcripts, translation, and call summaries.</p>
+
+            <h3>SilhouetteAI</h3>
+            <p>A browser extension that detects and redacts personal information in prompts on-device.</p>
+
+            <h3>Dysarthria Detection</h3>
+            <p>A CNN-LSTM speech detection model and a Streamlit app that uses Whisper and text-to-speech to improve clarity.</p>
+
+            <h3>BookYourShow</h3>
+            <p>Find nearby events on Android and sync your favorites with the companion web app.</p>
           </div>
           <div class="info-panel-footer">
             <button class="close-panel" onclick="event.stopPropagation(); game.closeInfo(); return false;">★ PRESS E TO CLOSE ★</button>
