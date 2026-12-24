@@ -1,827 +1,307 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-opening="teal">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Shamsheer Rahiman | AI &amp; ML Portfolio</title>
-  <meta name="description" content="Shamsheer Rahiman builds AI systems and evaluation pipelines for voice agents, LLM applications, and machine learning.">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-  <link href="assets/css/game-mode.css" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shamsheer Rahiman, software and AI engineer</title>
+<meta name="description" content="Software and AI engineer in Los Angeles. MS in Computer Science at USC, graduating May 2027. Production data and AI tools, published AI evaluation research, and projects you can try on the page.">
+<meta name="theme-color" content="#0b3a40">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shamsheer Rahiman, software and AI engineer">
+<meta property="og:description" content="Jugaad. Hindi for “hold on, I’ll make it work.” Available full time from June 2027.">
+<meta property="og:url" content="https://5ham5h33r.github.io/">
+<meta property="og:image" content="https://5ham5h33r.github.io/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anek-devanagari-jugaad.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mukta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<button class="skip motion" type="button">Turn motion off</button>
 
-  <!-- ======= Game Mode Toggle Button ======= -->
-  <button class="game-mode-toggle" onclick="toggleGameMode()">
-    <i class="bx bx-game"></i>
-    <span class="toggle-text">Game Mode</span>
-  </button>
+<header class="top">
+  <a class="name" href="#top">Shamsheer Rahiman</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <!-- ======= Game Container ======= -->
-  <div class="game-container">
-    <canvas id="gameCanvas" tabindex="0"></canvas>
-    <div class="game-ui">
-      <div class="current-room">🏠 Main Hub</div>
-      <div class="controls">
-        <div>WASD - Move</div>
-        <div>SPACE - Jump</div>
-        <div>E - Interact</div>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="pin">
+    <div class="hero-text">
+      <h1><span class="entry"><span class="jugaad" lang="hi">जुगाड़</span> <span class="say">joo-GAAD, noun</span></span> <span class="keep">Jugaad. Hindi for</span> <span class="keep">“hold on, I’ll</span> <span class="keep">make it work.”</span></h1>
+      <div>
+        <p>I’m a software and AI engineer in Los Angeles. I graduate from USC with a master’s in computer science in May 2027 and can start full time in June.</p>
+        <p>I co-wrote a <a href="#research">NeurIPS 2026 workshop paper</a> on testing AI.</p>
+        <p class="actions">
+          <a class="button" href="mailto:shamsheerkhalid99@gmail.com">Email me</a>
+          <a href="https://www.linkedin.com/in/shamsheer-rahiman">LinkedIn</a>
+          <a href="https://github.com/5ham5h33r">GitHub</a>
+        </p>
       </div>
     </div>
-    <div class="info-panel"></div>
+
+    <div class="compare" id="compare">
+      <svg class="before" viewBox="0 -400 1440 800" preserveAspectRatio="none" aria-hidden="true"><path id="sound" d="M0 -152.7Q8 -260.5 12 -266.5Q16 -272.4 20 -257.4Q24 -242.4 28 -227.8Q32 -213.2 36 -200.4Q40 -187.7 44 -176.7Q48 -165.6 52 -156.4Q56 -147.2 60 -139.5Q64 -131.7 68 -124.6Q72 -117.5 76 -122.9Q80 -128.4 84 -183.9Q88 -239.5 92 -263.2Q96 -286.8 100 -269.0Q104 -251.3 108 -231.5Q112 -211.7 116 -208.0Q120 -204.3 124 -195.1Q128 -185.8 132 -199.6Q136 -213.5 140 -251.7Q144 -289.9 148 -289.2Q152 -288.5 156 -273.9Q160 -259.3 164 -252.4Q168 -245.6 172 -232.7Q176 -219.8 180 -205.8Q184 -191.8 188 -180.6Q192 -169.4 196 -162.8Q200 -156.1 204 -147.4Q208 -138.7 212 -130.5Q216 -122.3 220 -128.8Q224 -135.2 228 -182.1Q232 -228.9 236 -232.5Q240 -236.1 244 -230.4Q248 -224.7 252 -220.5Q256 -216.2 260 -200.0Q264 -183.8 268 -187.8Q272 -191.8 276 -243.1Q280 -294.4 284 -314.4Q288 -334.5 292 -321.7Q296 -308.9 300 -301.5Q304 -294.0 308 -275.8Q312 -257.6 316 -243.0Q320 -228.4 324 -211.6Q328 -194.9 332 -182.3Q336 -169.6 340 -155.2Q344 -140.8 348 -135.2Q352 -129.7 356 -124.2Q360 -118.7 364 -131.2Q368 -143.7 372 -186.6Q376 -229.6 380 -250.5Q384 -271.4 388 -257.7Q392 -244.0 396 -230.7Q400 -217.4 404 -204.6Q408 -191.9 412 -184.7Q416 -177.6 420 -199.7Q424 -221.8 428 -274.4Q432 -327.0 436 -318.4Q440 -309.9 444 -292.7Q448 -275.4 452 -252.1Q456 -228.8 460 -217.2Q464 -205.5 468 -203.2Q472 -200.9 476 -191.6Q480 -182.3 484 -174.7Q488 -167.2 492 -152.9Q496 -138.6 500 -131.5Q504 -124.3 508 -122.0Q512 -119.6 516 -171.2Q520 -222.8 524 -244.0Q528 -265.2 532 -256.4Q536 -247.6 540 -228.9Q544 -210.2 548 -201.8Q552 -193.5 556 -194.4Q560 -195.4 564 -243.2Q568 -291.0 572 -311.7Q576 -332.5 580 -313.8Q584 -295.1 588 -279.3Q592 -263.5 596 -248.4Q600 -233.2 604 -221.8Q608 -210.3 612 -198.9Q616 -187.5 620 -178.0Q624 -168.5 628 -158.9Q632 -149.3 636 -140.6Q640 -131.8 644 -125.7Q648 -119.6 652 -114.0Q656 -108.4 660 -103.0Q664 -97.6 668 -93.4Q672 -89.2 676 -84.6Q680 -79.9 684 -89.1Q688 -98.4 692 -159.8Q696 -221.3 700 -260.1Q704 -299.0 708 -292.3Q712 -285.6 716 -266.3Q720 -247.1 724 -226.6Q728 -206.0 732 -195.2Q736 -184.3 740 -174.3Q744 -164.3 748 -156.0Q752 -147.7 756 -139.6Q760 -131.4 764 -123.9Q768 -116.3 772 -138.6Q776 -160.8 780 -218.7Q784 -276.7 788 -275.5Q792 -274.3 796 -258.3Q800 -242.2 804 -223.5Q808 -204.8 812 -196.8Q816 -188.8 820 -180.9Q824 -173.1 828 -208.8Q832 -244.5 836 -290.0Q840 -335.6 844 -326.8Q848 -318.1 852 -297.6Q856 -277.0 860 -260.0Q864 -242.9 868 -230.7Q872 -218.4 876 -211.6Q880 -204.8 884 -196.7Q888 -188.5 892 -179.7Q896 -170.9 900 -162.1Q904 -153.3 908 -146.7Q912 -140.2 916 -149.9Q920 -159.6 924 -181.0Q928 -202.4 932 -216.0Q936 -229.6 940 -223.2Q944 -216.8 948 -203.1Q952 -189.4 956 -180.1Q960 -170.8 964 -188.2Q968 -205.6 972 -261.2Q976 -316.7 980 -325.2Q984 -333.7 988 -334.2Q992 -334.7 996 -316.8Q1000 -298.9 1004 -271.0Q1008 -243.0 1012 -228.4Q1016 -213.8 1020 -203.7Q1024 -193.7 1028 -179.5Q1032 -165.2 1036 -154.3Q1040 -143.5 1044 -138.5Q1048 -133.5 1052 -142.9Q1056 -152.2 1060 -216.9Q1064 -281.5 1068 -298.2Q1072 -315.0 1076 -296.9Q1080 -278.8 1084 -262.3Q1088 -245.8 1092 -234.7Q1096 -223.7 1100 -212.0Q1104 -200.4 1108 -215.2Q1112 -230.1 1116 -275.9Q1120 -321.6 1124 -333.7Q1128 -345.9 1132 -320.6Q1136 -295.3 1140 -291.4Q1144 -287.6 1148 -267.4Q1152 -247.1 1156 -233.2Q1160 -219.3 1164 -202.5Q1168 -185.7 1172 -177.8Q1176 -169.9 1180 -159.6Q1184 -149.4 1188 -147.8Q1192 -146.2 1196 -147.7Q1200 -149.2 1204 -195.4Q1208 -241.5 1212 -257.3Q1216 -273.2 1220 -269.7Q1224 -266.1 1228 -251.7Q1232 -237.4 1236 -221.3Q1240 -205.2 1244 -202.3Q1248 -199.4 1252 -263.6Q1256 -327.8 1260 -350.9Q1264 -373.9 1268 -354.2Q1272 -334.5 1276 -311.8Q1280 -289.2 1284 -273.6Q1288 -258.1 1292 -245.3Q1296 -232.4 1300 -217.7Q1304 -202.9 1308 -190.6Q1312 -178.4 1316 -169.8Q1320 -161.3 1324 -153.0Q1328 -144.7 1332 -137.7Q1336 -130.8 1340 -124.1Q1344 -117.4 1348 -112.9Q1352 -108.4 1356 -103.6Q1360 -98.9 1364 -94.4Q1368 -90.0 1372 -85.5Q1376 -81.0 1380 -76.8Q1384 -72.5 1388 -67.7Q1392 -63.0 1396 -57.5Q1400 -52.0 1404 -45.8Q1408 -39.5 1412 -34.2Q1416 -28.8 1420 -23.4Q1424 -17.9 1428 -12.7Q1432 -7.5 1436 -3.8L1440 0.0L1440 0.0Q1432 6.9 1428 11.4Q1424 16.0 1420 20.6Q1416 25.2 1412 30.5Q1408 35.8 1404 41.1Q1400 46.4 1396 51.1Q1392 55.7 1388 59.4Q1384 63.1 1380 66.2Q1376 69.3 1372 73.2Q1368 77.1 1364 80.4Q1360 83.8 1356 89.0Q1352 94.2 1348 100.9Q1344 107.6 1340 115.6Q1336 123.5 1332 131.9Q1328 140.3 1324 148.5Q1320 156.8 1316 167.9Q1312 179.0 1308 191.2Q1304 203.4 1300 215.9Q1296 228.3 1292 241.4Q1288 254.6 1284 270.0Q1280 285.4 1276 300.4Q1272 315.4 1268 334.9Q1264 354.5 1260 334.5Q1256 314.5 1252 257.1Q1248 199.7 1244 203.8Q1240 207.9 1236 213.4Q1232 218.9 1228 237.2Q1224 255.5 1220 266.0Q1216 276.6 1212 268.9Q1208 261.1 1204 207.9Q1200 154.7 1196 150.3Q1192 145.9 1188 150.8Q1184 155.7 1180 168.1Q1176 180.6 1172 191.8Q1168 203.1 1164 220.2Q1160 237.2 1156 241.7Q1152 246.1 1148 263.8Q1144 281.4 1140 300.5Q1136 319.6 1132 358.3Q1128 397.1 1124 376.2Q1120 355.4 1116 294.7Q1112 234.1 1108 222.7Q1104 211.3 1100 219.1Q1096 227.0 1092 240.6Q1088 254.2 1084 270.6Q1080 287.1 1076 304.4Q1072 321.7 1068 291.2Q1064 260.7 1060 202.2Q1056 143.7 1052 135.1Q1048 126.4 1044 136.5Q1040 146.5 1036 160.7Q1032 175.0 1028 187.2Q1024 199.4 1020 209.1Q1016 218.7 1012 231.5Q1008 244.4 1004 256.2Q1000 267.9 996 278.6Q992 289.3 988 309.5Q984 329.8 980 342.2Q976 354.6 972 298.9Q968 243.3 964 221.0Q960 198.8 956 207.2Q952 215.5 948 219.5Q944 223.4 940 233.4Q936 243.3 932 229.2Q928 215.1 924 189.7Q920 164.3 916 150.5Q912 136.6 908 146.3Q904 155.9 900 164.1Q896 172.3 892 182.8Q888 193.4 884 204.4Q880 215.4 876 227.9Q872 240.4 868 255.6Q864 270.9 860 286.4Q856 301.8 852 321.8Q848 341.8 844 347.4Q840 353.1 836 301.4Q832 249.6 828 214.5Q824 179.4 820 189.6Q816 199.8 812 212.5Q808 225.2 804 240.3Q800 255.4 796 273.9Q792 292.4 788 282.3Q784 272.3 780 217.7Q776 163.2 772 143.7Q768 124.1 764 128.9Q760 133.8 756 145.7Q752 157.6 748 170.3Q744 183.0 740 192.9Q736 202.9 732 209.0Q728 215.1 724 228.2Q720 241.4 716 265.6Q712 289.9 708 311.5Q704 333.2 700 299.9Q696 266.6 692 184.9Q688 103.2 684 88.1Q680 72.9 676 77.1Q672 81.3 668 85.5Q664 89.8 660 96.0Q656 102.3 652 109.1Q648 116.0 644 123.0Q640 130.1 636 138.3Q632 146.4 628 153.9Q624 161.4 620 172.4Q616 183.5 612 192.5Q608 201.6 604 215.2Q600 228.8 596 240.6Q592 252.5 588 278.8Q584 305.0 580 329.4Q576 353.8 572 321.4Q568 289.0 564 236.7Q560 184.3 556 186.4Q552 188.5 548 202.3Q544 216.1 540 231.8Q536 247.6 532 251.8Q528 256.1 524 222.1Q520 188.0 516 149.1Q512 110.2 508 116.9Q504 123.5 500 136.3Q496 149.1 492 159.0Q488 168.9 484 182.1Q480 195.2 476 208.2Q472 221.2 468 225.7Q464 230.2 460 227.2Q456 224.1 452 248.1Q448 272.1 444 294.1Q440 316.1 436 325.6Q432 335.2 428 272.8Q424 210.5 420 193.8Q416 177.2 412 188.4Q408 199.6 404 215.3Q400 231.0 396 252.3Q392 273.7 388 289.5Q384 305.3 380 278.4Q376 251.5 372 194.2Q368 136.8 364 124.2Q360 111.6 356 121.3Q352 131.0 348 138.3Q344 145.5 340 166.0Q336 186.5 332 201.2Q328 215.9 324 233.6Q320 251.4 316 261.3Q312 271.3 308 283.9Q304 296.5 300 293.1Q296 289.6 292 325.8Q288 362.0 284 335.8Q280 309.5 276 251.2Q272 192.9 268 187.6Q264 182.3 260 200.5Q256 218.7 252 238.6Q248 258.4 244 258.3Q240 258.2 236 247.6Q232 237.0 228 189.7Q224 142.4 220 136.4Q216 130.4 212 136.5Q208 142.6 204 150.8Q200 159.1 196 168.8Q192 178.6 188 192.7Q184 206.9 180 224.0Q176 241.2 172 258.8Q168 276.4 164 296.4Q160 316.4 156 340.4Q152 364.3 148 369.0Q144 373.7 140 311.4Q136 249.2 132 218.9Q128 188.7 124 198.9Q120 209.1 116 224.0Q112 238.8 108 255.7Q104 272.6 100 284.1Q96 295.7 92 257.4Q88 219.2 84 172.4Q80 125.6 76 123.7Q72 121.8 68 129.4Q64 137.0 60 146.1Q56 155.3 52 165.7Q48 176.2 44 188.2Q40 200.2 36 214.0Q32 227.9 28 243.8Q24 259.7 20 275.7Q16 291.6 12 282.3Q8 272.9 4 209.7L0 146.5Z"/></svg>
+      <svg class="after" viewBox="0 -400 1440 800" preserveAspectRatio="none" aria-hidden="true"><use href="#sound"/></svg>
+      <span class="playhead" aria-hidden="true"></span>
+      <input id="cut" type="range" min="0" max="100" value="50" aria-label="Compare the sound before and after my fix" aria-valuetext="Left half at 12.6% volume, right half at 100%">
+      <span class="handle" aria-hidden="true"><b class="low">12.6% volume</b><b class="full">100%</b><i><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6zM15 6l6 6-6 6z"/></svg></i></span>
+    </div>
+
+    <div class="story">
+      <button class="button" id="play" type="button">Hear the difference</button>
+      <p>For example, Windows said Chrome was at full volume. Two hidden channel levels were holding it at 12.6%. I found them and published <a href="https://github.com/5ham5h33r/chrome-volume-rescue">the script that resets them</a>. The fix held after a restart.</p>
+    </div>
   </div>
+</section>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+<section class="work wrap" id="work">
+  <h2>Work and education</h2>
 
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Shamsheer Rahiman</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://twitter.com/5ham5h33r" class="twitter"><i class="bx bxl-twitter"></i></a>
-          <!-- <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a> -->
-          <a href="https://www.instagram.com/5ham5h33r" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <!-- <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a> -->
-          <a href="https://www.linkedin.com/in/shamsheer-rahiman" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-          <a href="https://github.com/5ham5h33r" class="github"><i class="fab fa-github"></i></a>
-          <a href="https://www.kaggle.com/shamsheerrahiman" class="github"><i class="fab fa-kaggle"></i></a>
-
-
-        </div>
+  <article class="job">
+    <header>
+      <h3>Centific</h3>
+      <p>AI Research Intern<br>May to December 2026<br>Remote, US</p>
+    </header>
+    <div class="results">
+      <div>
+        <h4>Tests across 10+ AI models pick up where they stopped</h4>
+        <p>When rate limits or broken responses stop a run, my Python platform saves its place and retries. We reuse it for new model releases and a public leaderboard.</p>
       </div>
-
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#skills" class="nav-link scrollto"><i class="bx bx-code-alt"></i> <span>Skills</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
-          <!-- <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li> -->
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-        </ul>
-      </nav><!-- .nav-menu -->
-    </div>
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Shamsheer Rahiman</h1>
-      <p><span class="typed" data-typed-items="AI Research Intern, ML Engineer, Data Scientist">AI Research Intern</span></p>
-    </div>
-  </section><!-- End Hero -->
-
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>About</h2>
-          <p>I build AI systems and the evaluation pipelines that measure how well they work. My projects span real-time voice agents, LLM benchmarking, and the data pipelines behind production machine learning.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>AI Research &amp; Machine Learning</h3>
-            <p>I'm an AI Research Intern at Centific and an MS Computer Science student at the University of Southern California, with an expected graduation in May 2027. Previously, I built machine learning and data products at ION Group.</p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span><a href="tel:+12133017940" style="color: inherit;">+1 (213) 301-7940</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span><a href="mailto:shamsheerkhalid99@gmail.com" style="color: inherit;">shamsheerkhalid99@gmail.com</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Los Angeles, CA</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Education:</strong> <span>MS Computer Science (USC)<br>B.Tech Data Science (NMIMS)</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>GitHub:</strong> <span><a href="https://github.com/5ham5h33r" style="color: inherit;" target="_blank">@5ham5h33r</a></span></li>
-                </ul>
-              </div>
-            </div>
-            <!-- <p>
-              Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut. Nulla accusantium dolor incidunt officia tempore. Et eius omnis.
-              Cupiditate ut dicta maxime officiis quidem quia. Sed et consectetur qui quia repellendus itaque neque. Aliquid amet quidem ut quaerat cupiditate. Ab et eum qui repellendus omnis culpa magni laudantium dolores.
-            </p> -->
-          </div>
-        </div>
-
+      <div>
+        <h4>I recommended the team’s default model</h4>
+        <p>I ran the candidates head to head on quality, cost, speed and consistency. I also wrote 50+ test tasks and 20 job personas to fill gaps in our benchmarks.</p>
       </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Facts Section ======= -->
-    <!-- <section id="facts" class="facts">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row no-gutters">
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <i class="bi bi-emoji-smile"></i>
-              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Happy Clients</strong> consequuntur quae</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Projects</strong> adipisci atque cum quia aut</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hours Of Support</strong> aut commodi quaerat</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="count-box">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hard Workers</strong> rerum asperiores dolor</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>End Facts Section -->
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Skills & Technologies</h2>
-        </div>
-
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12">
-            
-            <div class="skill-category">
-              <h4><i class="bi bi-code-slash"></i> Programming Languages</h4>
-              <div class="skill-tags">
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">Java</span>
-                <span class="skill-tag">Kotlin</span>
-                <span class="skill-tag">C</span>
-                <span class="skill-tag">C++</span>
-                <span class="skill-tag">R</span>
-                <span class="skill-tag">SQL</span>
-                <span class="skill-tag">HTML</span>
-                <span class="skill-tag">CSS</span>
-                <span class="skill-tag">JavaScript</span>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <h4><i class="bi bi-cpu"></i> Data Science & Machine Learning</h4>
-              <div class="skill-tags">
-                <span class="skill-tag">PySpark</span>
-                <span class="skill-tag">TensorFlow</span>
-                <span class="skill-tag">PyTorch</span>
-                <span class="skill-tag">Scikit-learn</span>
-                <span class="skill-tag">Pandas</span>
-                <span class="skill-tag">Keras</span>
-                <span class="skill-tag">LangChain</span>
-                <span class="skill-tag">Retrieval-Augmented Generation</span>
-                <span class="skill-tag">LLM Evaluation</span>
-                <span class="skill-tag">NLP</span>
-                <span class="skill-tag">Deep Learning</span>
-                <span class="skill-tag">Computer Vision</span>
-                <span class="skill-tag">LLMs</span>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <h4><i class="bi bi-cloud"></i> Cloud & Big Data</h4>
-              <div class="skill-tags">
-                <span class="skill-tag">Azure</span>
-                <span class="skill-tag">Databricks</span>
-                <span class="skill-tag">Spark</span>
-                <span class="skill-tag">Hadoop</span>
-                <span class="skill-tag">MongoDB</span>
-                <span class="skill-tag">REST APIs</span>
-                <span class="skill-tag">MLflow</span>
-                <span class="skill-tag">Unity Catalog</span>
-                <span class="skill-tag">Google Cloud</span>
-                <span class="skill-tag">CI/CD</span>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <h4><i class="bi bi-tools"></i> Tools & Frameworks</h4>
-              <div class="skill-tags">
-                <span class="skill-tag">Flask</span>
-                <span class="skill-tag">Django</span>
-                <span class="skill-tag">Streamlit</span>
-                <span class="skill-tag">Tableau</span>
-                <span class="skill-tag">Power BI</span>
-                <span class="skill-tag">Git</span>
-                <span class="skill-tag">Docker</span>
-                <span class="skill-tag">Kubernetes</span>
-                <span class="skill-tag">Excel</span>
-                <span class="skill-tag">Android Studio</span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Skills Section -->
-
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          <p><a href="mailto:shamsheerkhalid99@gmail.com?subject=Resume%20request">Request my full resume</a>.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Summary</h3>
-            <div class="resume-item pb-0">
-              <h4>Shamsheer Abdul Rahiman</h4>
-              <p>AI Research Intern at Centific and MS Computer Science student at USC. Previously built and shipped machine learning models, LLM applications, and data pipelines at ION Group.</p>
-              <ul>
-                <li>Los Angeles, California</li>
-                <li><a href="tel:+12133017940" style="color: inherit;">+1 (213) 301-7940</a></li>
-                <li><a href="mailto:shamsheerkhalid99@gmail.com" style="color: inherit;">shamsheerkhalid99@gmail.com</a></li>
-                
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Master of Science in Computer Science</h4>
-              <h5>August 2025 – May 2027</h5>
-              <p><strong>University of Southern California</strong><br>Los Angeles, California</p>
-            </div>
-            <div class="resume-item">
-              <h4>Bachelor of Technology, Data Science</h4>
-              <h5>July 2020 – August 2024</h5>
-              <p><strong>NMIMS<br>Mukesh Patel School of Technology Management and Engineering</strong><br>Mumbai, India</p>
-              <p>CGPA: 3.76/4.0</p>
-              <p>Senior Technical Executive and Marketing Executive at ACM MPSTME<br>Executive at Rotaract Club of Bombay Airport</p>
-            </div>
-            <div class="resume-item">
-              <h4>HSC (Bifocal Computer Science)</h4>
-              <h5>June 2018 – March 2020</h5>
-              <p><em><b>Bhavans College</b><br>Mumbai, India</em></p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>AI Research Intern</h4>
-              <p><strong>Centific</strong></p>
-            </div>
-            <div class="resume-item">
-              <h4>Data Scientist / Software Engineer (ML/AI)</h4>
-              <h5>January 2024 - July 2025</h5>
-              <p><em><strong>ION Group</strong> - Mumbai, India</em></p>
-              <p><em>Global leader in mission-critical FinTech solutions with $2B+ revenue</em></p>
-              <ul>
-                <li><strong>Lead Scoring & Predictive Analytics:</strong> Built predictive lead scoring model using PySpark ML on Databricks, increasing conversion rates by 25% and team efficiency by 30%</li>
-                <li><strong>Agentic AI Framework:</strong> Developed agentic AI system with proprietary LLM + custom LangChain wrappers for real-time web search, reducing manual research time by 60%</li>
-                <li><strong>Automated Risk Flagging:</strong> Pioneered autonomous risk flagging system for meeting transcripts achieving 92% accuracy, cutting response lag by 70%</li>
-                <li><strong>Business Intelligence:</strong> Created SQL Agent + RAG chatbot for internal sales teams, reducing query resolution time by 15 hours weekly</li>
-                <li><strong>Sentiment Analysis:</strong> Performed sentiment analysis on product reviews using NLP (NLTK, VADER, Hugging Face), identifying 15% boost in customer satisfaction</li>
-                <li><strong>Cloud Deployment:</strong> Released Flask app on Azure App Service, cutting latency by 80% and supporting 1,000+ users</li>
-                <li><strong>Data Pipeline Optimization:</strong> Redesigned sales pipelines reducing runtime from 3 hours to 15 minutes, improving downstream accuracy by 30%</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Software Development Intern</h4>
-              <h5>December 2022 - June 2023</h5>
-              <p><em><strong>rFund.ai</strong> - Mumbai, India</em></p>
-              <ul>
-                <li>Authored automated script using APIs to map 10K+ orderbook records into structured MongoDB dictionaries</li>
-                <li>Fabricated Slack bots for API status notifications and settlement reminders, cutting delays by 40%</li>
-                <li>Assisted in creating 15+ performance metrics to monitor trading strategies for data-backed optimization</li>
-                <li>Collaborated in developing Streamlit Dashboard for backend monitoring and real-time visibility</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Featured Projects</h2>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-md-6">
-            <article class="portfolio-card portfolio-content">
-              <h3>GiveMeVoice</h3>
-              <div class="portfolio-tags">
-                <span class="tag">Node.js</span>
-                <span class="tag">WebSockets</span>
-                <span class="tag">Twilio</span>
-                <span class="tag">OpenAI Realtime</span>
-              </div>
-              <p>A voice agent that makes and answers phone calls. It connects Twilio Media Streams to the OpenAI Realtime API and provides live transcripts, in-call translation, and structured call summaries. A mock mode lets you try the workflow without API credentials.</p>
-              <div class="d-flex flex-wrap gap-3 mt-auto pt-3">
-                <a href="https://github.com/5ham5h33r/GiveMeVoice" aria-label="Source code for GiveMeVoice">Source code</a>
-                <a href="https://drive.google.com/file/d/1ycTWV5zDU4iZj2_g7Y_bovpN3GTDRUfs/view?usp=sharing" aria-label="Watch a demo call for GiveMeVoice">Watch a demo call</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6">
-            <article class="portfolio-card portfolio-content">
-              <h3>SilhouetteAI</h3>
-              <div class="portfolio-tags">
-                <span class="tag">Chrome Extensions</span>
-                <span class="tag">ONNX Runtime Web</span>
-                <span class="tag">WebAssembly</span>
-              </div>
-              <p>A browser extension that identifies and redacts personal information in prompts before they leave the browser. It runs a named-entity recognition model locally and uses reversible tokens to restore original values in the displayed response.</p>
-              <div class="d-flex flex-wrap gap-3 mt-auto pt-3">
-                <a href="https://github.com/5ham5h33r/SilhouetteAI" aria-label="Source code for SilhouetteAI">Source code</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6">
-            <article class="portfolio-card portfolio-content">
-              <h3>Dysarthria Detection</h3>
-              <div class="portfolio-tags">
-                <span class="tag">TensorFlow</span>
-                <span class="tag">Keras</span>
-                <span class="tag">Whisper</span>
-                <span class="tag">Streamlit</span>
-              </div>
-              <p>A CNN-LSTM model that reached 91% accuracy on dysarthric speech detection. The Streamlit app uses Whisper and text-to-speech to turn detected speech into clearer audio.</p>
-              <div class="d-flex flex-wrap gap-3 mt-auto pt-3">
-                <a href="https://github.com/Dysarthria-Speech-Defect-Recognition/dysarthria-detection" aria-label="Source code for Dysarthria Detection">Source code</a>
-                <a href="https://dysarthriadetection.streamlit.app/" aria-label="Open the app for Dysarthria Detection">Open the app</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6">
-            <article class="portfolio-card portfolio-content">
-              <h3>BookYourShow</h3>
-              <div class="portfolio-tags">
-                <span class="tag">Kotlin</span>
-                <span class="tag">Jetpack Compose</span>
-                <span class="tag">MongoDB Atlas</span>
-                <span class="tag">Google Cloud</span>
-              </div>
-              <p>An Android app for finding nearby events through Ticketmaster and Google Places. Users can save favorites and sync them with a companion web app through MongoDB Atlas.</p>
-              <div class="d-flex flex-wrap gap-3 mt-auto pt-3">
-                <a href="https://github.com/5ham5h33r/BookYourShow" aria-label="Source code for BookYourShow">Source code</a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <h3 class="mt-5 mb-0">Earlier Projects</h3>
-        <div class="portfolio-carousel-wrapper" data-aos="fade-up">
-          <div class="swiper portfolio-slider">
-            <div class="swiper-wrapper">
-
-              <!-- Book-Bae -->
-              <div class="swiper-slide">
-                <div class="portfolio-card">
-                  <div class="portfolio-image">
-                    <img src="assets/img/portfolio/portfolio-1.jpg" alt="Book-Bae">
-                    <div class="portfolio-overlay">
-                      <a href="https://github.com/5ham5h33r/Book_Bae" target="_blank" class="portfolio-link">
-                        <i class="bx bxl-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="portfolio-content">
-                    <h3>Book-Bae</h3>
-                    <div class="portfolio-tags">
-                      <span class="tag">Django</span>
-                      <span class="tag">Azure</span>
-                      <span class="tag">REST API</span>
-                      <span class="tag">Full-Stack</span>
-                    </div>
-                    <p>Architected a full-stack Django platform integrated with Google Play Books API, delivering personalized book recommendations for 5K+ books. Deployed publicly on Microsoft Azure with responsive user experience.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Anime Recommendation System -->
-              <div class="swiper-slide">
-                <div class="portfolio-card">
-                  <div class="portfolio-image">
-                    <img src="assets/img/portfolio/portfolio-2.jpg" alt="Anime Recommendation System">
-                    <div class="portfolio-overlay">
-                      <a href="https://github.com/5ham5h33r/Anime_Recommendation_System" target="_blank" class="portfolio-link">
-                        <i class="bx bxl-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="portfolio-content">
-                    <h3>Anime Recommendation System</h3>
-                    <div class="portfolio-tags">
-                      <span class="tag">Scikit-learn</span>
-                      <span class="tag">Pandas</span>
-                      <span class="tag">PyPi</span>
-                      <span class="tag">Streamlit</span>
-                    </div>
-                    <p>Constructed a hybrid anime recommender combining collaborative and content-based filtering. Packaged as a PyPi library and deployed via Streamlit, handling 10K+ anime entries for interactive exploration.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Checkers AI -->
-              <div class="swiper-slide">
-                <div class="portfolio-card">
-                  <div class="portfolio-image">
-                    <img src="assets/img/portfolio/portfolio-4.jpg" alt="Checkers AI">
-                    <div class="portfolio-overlay">
-                      <a href="https://github.com/5ham5h33r/Checkers_AI" target="_blank" class="portfolio-link">
-                        <i class="bx bxl-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="portfolio-content">
-                    <h3>Checkers AI</h3>
-                    <div class="portfolio-tags">
-                      <span class="tag">Python</span>
-                      <span class="tag">Minimax</span>
-                      <span class="tag">Game AI</span>
-                      <span class="tag">Pygame</span>
-                    </div>
-                    <p>Developed an intelligent Checkers game with AI opponent using minimax algorithm and alpha-beta pruning for optimal move selection and competitive gameplay.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- CodeBreaker Android -->
-              <div class="swiper-slide">
-                <div class="portfolio-card">
-                  <div class="portfolio-image">
-                    <img src="assets/img/portfolio/portfolio-5.jpg" alt="CodeBreaker Android">
-                    <div class="portfolio-overlay">
-                      <a href="https://github.com/5ham5h33r/CodeBreaker_Android" target="_blank" class="portfolio-link">
-                        <i class="bx bxl-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="portfolio-content">
-                    <h3>CodeBreaker Android</h3>
-                    <div class="portfolio-tags">
-                      <span class="tag">Android</span>
-                      <span class="tag">Java</span>
-                      <span class="tag">Mobile Dev</span>
-                      <span class="tag">Game</span>
-                    </div>
-                    <p>Created an engaging Android puzzle game that challenges players to crack codes using logic and deduction, featuring intuitive UI and progressive difficulty levels.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Treasure Hunter -->
-              <div class="swiper-slide">
-                <div class="portfolio-card">
-                  <div class="portfolio-image">
-                    <img src="assets/img/portfolio/portfolio-6.jpg" alt="Treasure Hunter">
-                    <div class="portfolio-overlay">
-                      <a href="https://github.com/5ham5h33r/TreasureHunter" target="_blank" class="portfolio-link">
-                        <i class="bx bxl-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="portfolio-content">
-                    <h3>Treasure Hunter</h3>
-                    <div class="portfolio-tags">
-                      <span class="tag">Android</span>
-                      <span class="tag">Java</span>
-                      <span class="tag">Game Dev</span>
-                      <span class="tag">Mobile</span>
-                    </div>
-                    <p>Developed an adventure-based Android game with interactive treasure hunting mechanics, dynamic map generation, and engaging gameplay experience.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Alien Invasion -->
-              <div class="swiper-slide">
-                <div class="portfolio-card">
-                  <div class="portfolio-image">
-                    <img src="assets/img/portfolio/portfolio-7.jpg" alt="Alien Invasion">
-                    <div class="portfolio-overlay">
-                      <a href="https://github.com/5ham5h33r/Alien_invasion" target="_blank" class="portfolio-link">
-                        <i class="bx bxl-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="portfolio-content">
-                    <h3>Alien Invasion</h3>
-                    <div class="portfolio-tags">
-                      <span class="tag">Python</span>
-                      <span class="tag">Pygame</span>
-                      <span class="tag">Game Dev</span>
-                      <span class="tag">OOP</span>
-                    </div>
-                    <p>Built a classic arcade-style space shooter game using Python and Pygame, featuring collision detection, score tracking, and increasing difficulty levels.</p>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-            <!-- Navigation -->
-            <div class="swiper-button-next"></div>
-            <div class="swiper-button-prev"></div>
-            <!-- Pagination -->
-            <div class="swiper-pagination"></div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-    <!-- End Portfolio Section -->
-
-    <!-- ======= Services Section ======= -->
-    <!-- <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
-            <div class="icon"><i class="bi bi-briefcase"></i></div>
-            <h4 class="title"><a href="">Lorem Ipsum</a></h4>
-            <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><i class="bi bi-card-checklist"></i></div>
-            <h4 class="title"><a href="">Dolor Sitema</a></h4>
-            <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon"><i class="bi bi-bar-chart"></i></div>
-            <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>
-            <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon"><i class="bi bi-binoculars"></i></div>
-            <h4 class="title"><a href="">Magni Dolores</a></h4>
-            <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon"><i class="bi bi-brightness-high"></i></div>
-            <h4 class="title"><a href="">Nemo Enim</a></h4>
-            <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon"><i class="bi bi-calendar4-week"></i></div>
-            <h4 class="title"><a href="">Eiusmod Tempor</a></h4>
-            <p class="description">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi</p>
-          </div>
-        </div>
-
-      </div>
-    </section> -->
-    <!-- End Services Section -->
-
-    <!-- ======= Testimonials Section ======= -->
-    <!-- <section id="testimonials" class="testimonials section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-              </div>
-            </div>
-
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-    </section> -->
-    <!-- End Testimonials Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-        </div>
-
-        <div class="row" data-aos="fade-in">
-
-          <div class="col-lg-10 d-flex align-items-stretch">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Los Angeles, California</p>
-              </div>
-
-              <a href="mailto:shamsheerkhalid99@gmail.com">
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>shamsheerkhalid99@gmail.com</p>
-              </div>
-              </a>
-
-              <a href="tel:+12133017940">
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+1 (213) 301-7940</p>
-              </div>
-              </a>
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.4478893956907!2d-118.28520492402154!3d34.02053191825979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c7e2e2f4d9e1%3A0x1b8e8a5a8f8c8c8c!2sUniversity%20of%20Southern%20California!5e0!3m2!1sen!2sus!4v1624717503717" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>
-            </div>
-
-          </div>
-
-          <!-- <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="form-group col-md-6">
-                  <label for="name">Your Name</label>
-                  <input type="text" name="name" class="form-control" id="name" required>
-                </div>
-                <div class="form-group col-md-6">
-                  <label for="name">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email" required>
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="name">Subject</label>
-                <input type="text" class="form-control" name="subject" id="subject" required>
-              </div>
-              <div class="form-group">
-                <label for="name">Message</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
-          </div> -->
-
-        </div>
-
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= --> 
-  <footer id="footer">
-    <div class="container">
-      <div class="copyright">
-        <!-- &copy; Copyright <strong><span></span></strong> -->
-      </div>
-      <div class="credits">
-        <!-- -->
+      <div>
+        <h4>Pre-sales gets sourced briefs on prospects</h4>
+        <p>A Claude browser skill I built looks up the people in a meeting and returns links and screenshots.</p>
       </div>
     </div>
-  </footer>
-  <!-- End  Footer -->
+  </article>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <article class="job">
+    <header>
+      <h3>ION Group</h3>
+      <p>Data Scientist, Leadership Development Program<br>January 2024 to July 2025<br>Mumbai</p>
+    </header>
+    <div class="results">
+      <div class="etl">
+        <h4>A three-hour nightly job now takes 15 minutes</h4>
+        <div class="clock-row" id="after">
+          <svg class="clock" viewBox="0 0 200 200" role="img" aria-label="Clock drawn to scale. Before, the job covered 3 hours of the dial. Now it covers 15 minutes.">
+            <circle cx="100" cy="100" r="98" class="dial"/>
+            <circle cx="100" cy="100" r="38" pathLength="720" class="was"/>
+            <circle cx="100" cy="100" r="38" pathLength="720" class="now"/>
+            <g class="ticks"><path d="M100 8v9" transform="rotate(0 100 100)"/><path d="M100 8v5" transform="rotate(30 100 100)"/><path d="M100 8v5" transform="rotate(60 100 100)"/><path d="M100 8v9" transform="rotate(90 100 100)"/><path d="M100 8v5" transform="rotate(120 100 100)"/><path d="M100 8v5" transform="rotate(150 100 100)"/><path d="M100 8v9" transform="rotate(180 100 100)"/><path d="M100 8v5" transform="rotate(210 100 100)"/><path d="M100 8v5" transform="rotate(240 100 100)"/><path d="M100 8v9" transform="rotate(270 100 100)"/><path d="M100 8v5" transform="rotate(300 100 100)"/><path d="M100 8v5" transform="rotate(330 100 100)"/></g>
+            <path class="hand" d="M100 106V26"/><circle cx="100" cy="100" r="6" class="pinhead"/>
+          </svg>
+          <dl class="times"><div><dt>Before</dt><dd>3 hours</dd></div><div><dt>After</dt><dd><b>15 minutes</b></dd></div></dl>
+        </div>
+        <p>I moved it to Unity Catalog and rewrote it in Databricks SQL. That also corrected mismatches in 11,000+ contracts.</p>
+      </div>
+      <div>
+        <h4>1,000+ people draft contracts in an app I took from prototype to production</h4>
+        <p>I owned it end to end: Python and Flask on Azure, with PostgreSQL, Docker and automated deployment. It cut waiting time by 80% and saves over 400 hours a year, or ten full working weeks.</p>
+      </div>
+      <div>
+        <h4>Sales staff get their own data by asking for it</h4>
+        <p>My assistant uses retrieval over table schemas to turn a question into Databricks SQL, and tries again when a query fails. That removed 15 hours of manual requests a week.</p>
+      </div>
+      <div>
+        <h4>Lead conversions rose 25% with my scoring model</h4>
+        <p>Built with scikit-learn and PySpark, and tracked in MLflow. The scores went into Salesforce, where the sales team already worked.</p>
+      </div>
+    </div>
+  </article>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <article class="job small">
+    <header>
+      <h3>rFund.ai</h3>
+      <p>Software Development Intern<br>December 2022 to June 2023<br>Remote, India</p>
+    </header>
+    <div class="results">
+      <p>I loaded 10,000+ order-book records into MongoDB, built a dashboard for 15+ trading metrics, and wrote Slack bots that cut operational delays by 40%.</p>
+    </div>
+  </article>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/game-mode.js"></script>
+  <article class="job small">
+    <header><h3>Education</h3></header>
+    <div class="results">
+      <p><b>University of Southern California</b><br>Master’s in Computer Science, August 2025 to May 2027</p>
+      <p><b>NMIMS, Mumbai</b><br>Bachelor’s in Data Science, July 2020 to August 2024</p>
+    </div>
+  </article>
+</section>
 
+<section class="research" id="research">
+  <div class="wrap">
+    <div class="finding">
+      <div>
+        <h2>The best AI model got 80% of health tasks right. Only 18% were fit to hand over.</h2>
+        <p class="lead">That’s from a paper I co-wrote, accepted at a workshop of NeurIPS, one of the largest AI research conferences. We gave six leading models real health-job tasks and checked whether a professional could use the results.</p>
+      </div>
+      <a class="cover" href="https://openreview.net/forum?id=4xfVslm99c">
+        <span class="title">Healthcare.pdf: Evaluating Deliverables, Not Answers, in Health Occupations</span>
+        <span class="authors">Guanyu Huo, Shivali Dalmia, <b>Shamsheer Rahiman</b>, Prasanna Desikan</span>
+        <span class="venue"><b>NeurIPS 2026</b> Poster at the GenAI4Health workshop</span>
+        <span class="go">See it on OpenReview</span>
+      </a>
+    </div>
+    <div class="track" id="track">
+    <div class="stage" id="stage" data-step="3">
+      <div class="steps">
+        <div><h3>179 tasks from health jobs</h3><p>Each page is one task for the strongest model: read a real document, such as a drug label, then write what the job calls for.</p></div>
+        <div><h3>143 had the right answers</h3><p>By the usual scoring, that’s a strong result. The 36 dark pages got it wrong.</p></div>
+        <div><h3>33 met every requirement</h3><p>Shown in yellow. The 110 grey ones were right but missed something else the job needs, such as showing where a claim came from.</p></div>
+      </div>
+      <div class="sheet" role="img" aria-label="179 pages, one for each task. 33 met every requirement, 110 had the right answers but missed another requirement, and 36 got the answers wrong."><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="pass"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="near"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i></div>
+    </div>
+    </div>
+    <div class="paper">
+      <p>I worked on the tasks, the clinical personas and the model evaluations. The counts are the paper’s rates, 79.9% and 18.4%, applied to its 179 tasks.</p>
+      <p><a href="https://www.centific.com/publications/healthcare-pdf-evaluating-deliverables-not-answers-in-health-occupations">Read the paper</a><br>
+      <a href="https://huggingface.co/datasets/CentificResearchLab/Healthcare.pdf">Try 25 of the tasks on Hugging Face</a><br>
+      <a href="https://www.centific.com/blog/healthcare-ai-evaluation-benchmark">Read our plain-English article</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="projects wrap" id="projects">
+  <h2>Projects</h2>
+
+  <article class="feature remote">
+    <div class="copy">
+      <h3>I worked out my soundbar’s Bluetooth protocol and built a Windows remote for it</h3>
+      <div>
+        <p>I read through TCL’s Android app to learn the commands it sends. My Windows app sends them itself, with no account and no phone. Every release has to pass 152 checks.</p>
+        <p class="made">C#, .NET 10, WPF, Bluetooth LE. <a href="https://github.com/5ham5h33r/tcl-soundbar-control">Code and&nbsp;download</a></p>
+      </div>
+    </div>
+    <div role="group" aria-label="Soundbar remote demo">
+      <div class="bar" id="bar">
+        <output id="display" for="vol">Volume 24</output>
+        <div class="strip"><span class="leds" aria-hidden="true"><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><input id="vol" type="range" min="0" max="100" value="24" aria-label="Soundbar volume"><span class="knob" aria-hidden="true"></span></div>
+      </div>
+      <div class="controls">
+        <p>Drag the lights to change the volume.</p>
+        <label for="source">Input <select id="source"><option value="1">HDMI eARC</option><option value="2">Optical</option><option value="3">AUX</option><option value="4">USB</option><option value="5">Bluetooth</option></select></label>
+        <label for="mode">Sound <select id="mode"><option value="6">Standard</option><option value="3">Movie</option><option value="1">Music</option><option value="2">Voice</option><option value="4">Game</option><option value="5">Sports</option></select></label>
+        <button type="button" id="mute" aria-pressed="false">Mute</button>
+      </div>
+      <div class="bytes" id="bytes" aria-hidden="true"><span>52</span><span>43</span><span>01</span><span>01</span><span>00</span><span class="on">20</span><span>00</span><span>06</span><span>00</span><span class="on">02</span><span>00</span><span class="on">18</span><span>00</span><span>00</span></div>
+      <div class="notes"><p id="explain" aria-live="polite">02 means volume, 18 is 24 out of 100, and 20 is the checksum.</p><p>The soundbar is a drawing. The 14 bytes are real.</p></div>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <div class="copy">
+      <h3>SilhouetteAI catches private details before they reach a chatbot</h3>
+      <p>A browser extension for ChatGPT, Claude, Gemini, Perplexity and Copilot. Nothing it finds leaves your browser, and if it can’t clean a message safely, it doesn’t send it.</p>
+      <p>Edit the message to try the extension’s own detection code.</p>
+      <p class="made">JavaScript, Chrome Manifest V3. <a href="https://github.com/5ham5h33r/SilhouetteAI">Code</a></p>
+    </div>
+    <div class="demo redact" role="group" aria-label="Private detail detection demo">
+      <label for="prompt">Your message</label>
+      <textarea id="prompt" rows="4" spellcheck="false">Write a polite reply to dana@example.com. She was born 1991-06-14, her number is (213) 555-0142 and she wants a refund to 4111 1111 1111 1111.</textarea>
+      <p id="found" aria-live="polite">4 private details found</p>
+      <p id="clean">Write a polite reply to <mark>[EMAIL_1]</mark>. She was born <mark>[DOB_1]</mark>, her number is <mark>[PHONE_1]</mark> and she wants a refund to <mark>[CREDIT_CARD_1]</mark>.</p>
+    </div>
+  </article>
+
+  <article class="project panel" id="call">
+    <div class="copy">
+      <h3>GiveMeVoice makes the phone call for you</h3>
+      <p>You say what you need. It talks to whoever answers and shows the call in your language as it happens.</p>
+      <p><a href="https://drive.google.com/file/d/1ycTWV5zDU4iZj2_g7Y_bovpN3GTDRUfs/view?usp=sharing">Watch it make a real call</a></p>
+      <p class="made">Node.js, WebSockets, Twilio, OpenAI Realtime. <a href="https://github.com/5ham5h33r/GiveMeVoice">Code</a></p>
+    </div>
+    <div class="call">
+      <dl>
+        <div><dt>Landlord’s office</dt><dd>We’re very backed up. Maybe next month.<span lang="hi">हमारे पास बहुत काम है। शायद अगले महीने।</span></dd></div>
+        <div class="agent"><dt>GiveMeVoice</dt><dd>Can we schedule a technician within the next few days?<span lang="hi">क्या हम अगले कुछ दिनों में तकनीशियन का समय निर्धारित कर सकते हैं?</span></dd></div>
+        <div><dt>Landlord’s office</dt><dd>Okay, we’ll send someone Saturday at 10 a.m.<span lang="hi">ठीक है, हम शनिवार सुबह 10 बजे किसी को भेजेंगे।</span></dd></div>
+      </dl>
+      <p>From the app’s built-in practice call.</p>
+    </div>
+  </article>
+
+  <article class="project flip phone-project">
+    <div class="copy">
+      <h3>My Android app turns voicemail into text without sending it anywhere</h3>
+      <p>It reads the voicemail a Mint Mobile number already has, and the speech recognition runs on the phone. Tap a phrase to hear it.</p>
+      <p>Public preview, tested on a Galaxy S24 Ultra.</p>
+      <p class="made">Java, Android, Whisper, sherpa-onnx. <a href="https://github.com/5ham5h33r/visual-voicemail">Code and&nbsp;download</a></p>
+    </div>
+    <div class="phones">
+      <img src="images/voicemail-transcript.webp" width="640" height="1386" loading="lazy" alt="A sample voicemail open in the app, with a player at the top and the transcript below it.">
+      <img src="images/voicemail.webp" width="640" height="1386" loading="lazy" alt="The app’s introduction screen, with two sample voicemail phrases shown as text that can be tapped to play.">
+    </div>
+  </article>
+
+  <div class="more">
+    <div>
+      <h3>More projects</h3>
+      <ul>
+        <li><a href="https://github.com/5ham5h33r/UmbraCam">UmbraCam</a> turns a laptop’s infrared face-login sensor into an ordinary webcam. It runs on Windows and <a href="https://github.com/5ham5h33r/UmbraCam-Linux">Linux</a>.</li>
+        <li><a href="https://github.com/5ham5h33r/usc-seat-watch">USC Seat Watch</a> checks full USC classes for open seats about every 30 seconds.</li>
+        <li><a href="https://github.com/5ham5h33r/g14-bios-changelog">G14 BIOS Changelog</a> explains what changed between an ASUS laptop’s firmware versions.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Fixes to other people’s projects</h3>
+      <ul>
+        <li><a href="https://github.com/D0minatorX/rogcontrol/pull/3">rogcontrol, merged.</a> ASUS laptops on Linux rejected negative voltage offsets. I fixed the encoding and checked it on real hardware.</li>
+        <li><a href="https://github.com/seerge/g-helper/pull/6257">G-Helper, submitted.</a> An option to start the laptop in the performance mode you choose.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about wrap" id="about">
+  <div class="window"><img src="images/lake.jpg" width="1079" height="618" loading="lazy" alt="Shamsheer in a blue hoodie, seen from behind, looking across a green lake with mountains around it."></div>
+  <div>
+    <h2>About me</h2>
+    <p>I moved from Mumbai to Los Angeles in 2025 for my master’s. Before that I was at ION Group, where my team took third prize at the company hackathon.</p>
+    <p>At USC I’m on the data team at CARE-SC. I’ve helped teach prevention workshops for more than 500 students, and helped welcome over 400 new graduate students from 34 countries.</p>
+    <p>I like putting my own software on devices that didn’t come with it: phones, handheld consoles, even a Kindle.</p>
+  </div>
+</section>
+
+</main>
+
+<div class="ending" id="ending">
+<footer class="contact" id="contact">
+  <div class="contact-text">
+    <h2>Hiring for June 2027? I’d like to hear about it.</h2>
+    <p>I’m looking for software, AI and forward-deployed engineering roles. Until then I can work up to 20 hours a week, in LA or remotely.</p>
+    <p class="email"><a href="mailto:shamsheerkhalid99@gmail.com">shamsheerkhalid99@gmail.com</a></p>
+    <p class="actions">
+      <button class="button" type="button" id="copy">Copy email</button>
+      <a href="https://www.linkedin.com/in/shamsheer-rahiman">LinkedIn</a>
+      <a href="https://github.com/5ham5h33r">GitHub</a>
+    </p>
+  </div>
+  <div class="finale" id="finale" aria-hidden="true">
+    <svg class="echo" viewBox="0 -400 1440 400" preserveAspectRatio="none"><use href="#sound"/></svg>
+    <svg viewBox="0 -400 1440 400" preserveAspectRatio="none"><use href="#sound"/></svg>
+  </div>
+  <div class="colophon">
+    <p>Set in Anek and Mukta, both by Ek Type in Mumbai.</p>
+    <button class="motion" type="button">Turn motion off</button>
+  </div>
+</footer>
+</div>
+
+<script src="detection.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>
