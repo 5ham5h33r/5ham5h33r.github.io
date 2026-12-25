@@ -7,14 +7,13 @@
 const clamp = (n, low = 0, high = 1) => Math.min(high, Math.max(low, n));
 const QUIET = 0.125892535; // Chrome's measured channel level, about -18 dB
 
-/* 1. Chrome fix: drag the handle to compare, scroll to spread the fix, press to hear it. */
+/* 1. Chrome fix: drag the handle to compare, press to hear it. */
 const compare = {
   box: document.getElementById('compare'),
   input: document.getElementById('cut'),
-  scrolled: 0,
   cut: 50,
   draw() {
-    this.cut = Number(this.input.value) * (1 - this.scrolled);
+    this.cut = Number(this.input.value);
     this.box.style.setProperty('--cut', this.cut.toFixed(2));
     this.box.querySelector('.low').style.opacity = this.cut < 16 ? 0 : 1;
     this.box.querySelector('.full').style.opacity = this.cut > 88 ? 0 : 1;
@@ -150,7 +149,6 @@ compare.input.addEventListener('input', () => {
     links.forEach((a, i) => (i === current ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
 
     if (calm.matches) {
-      compare.scrolled = 0; compare.draw();
       after.style.removeProperty('--m');
       blanks.forEach((el) => el.style.removeProperty('--f'));
       stage.dataset.step = 3; finale.style.removeProperty('--loud');
@@ -161,11 +159,6 @@ compare.input.addEventListener('input', () => {
     // The contract fills itself in. Two blanks are done at the start, so it makes sense before anyone scrolls.
     const done = 2 + (shown.length - 2) * clamp(hero.classList.contains('holds') ? scrollY / (view * .34) : (scrollY - view * .03) / (view * .35));
     shown.forEach((el, i) => el.style.setProperty('--f', clamp(done - i).toFixed(3)));
-
-    // The fix spreads from the handle to the start of the sound.
-    const box = compare.box.getBoundingClientRect();
-    compare.scrolled = ease(clamp((view * .42 - box.top) / (view * .4)));
-    compare.draw();
 
     // The job shrinks from 3 hours to 15 minutes.
     const dial = after.getBoundingClientRect();
@@ -252,6 +245,15 @@ compare.input.addEventListener('input', () => {
   phone.addEventListener('change', arrange);
   document.querySelector('.top').classList.add('stick');
   dispatchEvent(new Event('resize'));
+}
+
+/* Opening or closing a row moves everything below it. Printing opens them all. */
+{
+  const rows = [...document.querySelectorAll('details')];
+  let closed = [];
+  rows.forEach((row) => row.addEventListener('toggle', () => dispatchEvent(new Event('resize'))));
+  addEventListener('beforeprint', () => { closed = rows.filter((row) => !row.open); closed.forEach((row) => { row.open = true; }); });
+  addEventListener('afterprint', () => closed.forEach((row) => { row.open = false; }));
 }
 
 /* 3. Soundbar remote. frame() follows public/protocol.js in tcl-soundbar-control. */
