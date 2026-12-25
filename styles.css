@@ -74,10 +74,31 @@ button,select,input,textarea{font:inherit;color:inherit}
 .hero{background:var(--field);color:var(--ink)}
 .hero .button{background:var(--act);color:var(--act-ink)}
 .hero .button:hover{background:var(--act-hover)}
-.pin{display:grid;grid-template-rows:auto minmax(clamp(170px,27vh,250px),1fr) auto;gap:clamp(12px,2.4vh,30px);min-height:max(600px,min(100svh,1040px));padding-top:calc(var(--bar) + clamp(20px,4.5vh,64px));overflow:clip}
-.hero-text{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;gap:24px clamp(28px,5vw,80px);padding-inline:var(--edge)}
-.hero-text p{font-size:20px;line-height:1.45}
+.pin{position:relative;display:grid;grid-template-rows:auto 1fr auto;min-height:max(600px,min(100svh,1040px));padding-top:calc(var(--bar) + clamp(20px,4.5vh,64px));overflow:clip}
+.hero h1{margin-bottom:22px;font-size:clamp(36px,min(4.7vw,8.6vh),68px);line-height:1}
+.hero-text{width:calc(var(--edge) + 46%);max-width:calc(var(--edge) + 610px);padding-left:var(--edge)}
+.hero-text p{max-width:31em;font-size:20px;line-height:1.45}
 .hero-text .actions{margin-top:20px}
+.note{align-self:end;grid-row:3;max-width:44ch;padding:16px 0 clamp(22px,4vh,40px) var(--edge);box-sizing:content-box;font-size:17px;line-height:1.45}
+/* The page is a made-up contract. Yellow marks what the app filled in. */
+.contract{position:absolute;top:calc(var(--bar) + clamp(20px,4.5vh,64px));right:var(--edge);bottom:0;width:min(41%,600px)}
+.page{height:100%;padding:clamp(24px,4.6vh,54px) clamp(24px,3.2vw,52px) 0;overflow:hidden;background:#fff;color:var(--teal);font:clamp(16px,min(1.42vw,2.6vh),25px)/1.6 "Times New Roman",Times,serif}
+.page p{margin:0 0 .8em;text-wrap:wrap}
+.page .heading{margin-bottom:.7em;font-size:1.5em;font-weight:700;line-height:1.1}
+.page .stamp{float:right;margin:0;font:400 15px/1.5 Mukta,sans-serif;color:var(--teal-soft)}
+.page .similar{width:fit-content;margin:-.3em 0 1em;padding:.36em .9em .3em;border-radius:10px;background:var(--teal);color:#fff;font:400 max(15px,.78em)/1.4 Mukta,sans-serif}
+.blank{--f:1;display:inline-block;margin:0 .1em;line-height:1.25;white-space:nowrap;background:var(--mist);box-shadow:inset 0 -2px var(--teal-soft)}
+.blank b{display:block;padding:0 .28em;font-weight:700;background:var(--yellow);clip-path:inset(0 calc(100% - var(--f)*100%) 0 0)}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;margin-top:2.4em;font-size:.86em}
+.sign span{padding-top:.35em;border-top:1.5px solid var(--teal)}
+
+/* Chrome fix, near the end of the projects */
+.rescue{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;overflow:hidden;border-radius:24px;background:var(--teal);color:#fff}
+.rescue .copy{display:grid;justify-items:start;gap:16px;padding:clamp(24px,3.4vw,48px)}
+.rescue .copy :is(h3,p){margin:0}
+.rescue .button{background:var(--yellow);color:var(--teal)}
+.rescue .button:hover{background:#ffd95f}
+.rescue .compare{height:clamp(240px,40vh,340px)}
 .compare{--cut:50;position:relative}
 .compare>svg{position:absolute;inset:-5% 0;width:100%;height:110%;fill:var(--loud-side)}
 .compare>.before{fill:var(--quiet-side)}
@@ -93,13 +114,11 @@ input:focus-visible+.handle i{outline:4px solid #fff;outline-offset:4px;box-shad
 .handle .low{font-weight:250;right:22px;bottom:calc(50% + 13% + 14px)}
 .handle .full{font-weight:800;left:42px;top:50%;translate:0 -42%;color:var(--on-loud)}
 .playhead{position:absolute;inset:0 auto 0 0;z-index:1;width:4px;background:#fff;opacity:0}
-.story{display:flex;align-items:center;gap:16px 28px;padding:0 var(--edge) clamp(22px,4vh,40px)}
-.story .button{flex:none}
-.story p{max-width:60ch;font-size:17px;line-height:1.45}
 
 /* Work */
-.work{padding-block:var(--gap)}
-.work>h2,.projects>h2{margin-bottom:clamp(36px,5vw,72px)}
+.work{padding-block:calc(var(--gap)*.55) var(--gap)}
+.projects>h2{margin-bottom:clamp(36px,5vw,72px)}
+.work>h2{margin-bottom:clamp(22px,2.6vw,38px)}
 .job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(24px,4vw,64px);padding-block:48px;border-top:1px solid var(--rule)}
 .job>header{position:sticky;top:calc(var(--bar) + 28px);align-self:start}
 .job header p{margin-top:12px;color:var(--teal-soft);font-size:17px;line-height:1.45}
@@ -239,7 +258,9 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
 .window{overflow:hidden;border-radius:24px;aspect-ratio:1079/600}
 .window img{width:100%;height:100%;object-fit:cover}
 .moving .window img{height:116%;transform:translateY(calc(-7% + var(--d,0)*5%))}
-.about h2{margin-bottom:20px}
+.about{background:var(--teal);color:#fff;padding-block:var(--gap);--word:var(--yellow)}
+.about h2{margin-bottom:20px;font-size:clamp(33px,min(4vw,7.4vh),56px);line-height:1.04}
+.about .entry{margin:-.2em 0 .02em}
 .about p{max-width:58ch}
 
 /* Ending */
@@ -261,19 +282,25 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
 .colophon .motion:hover{color:#fff;text-decoration:underline;text-underline-offset:.18em}
 @media(scripting:none){.motion{display:none}}
 
-/* While scrolling: the opening holds still for a short stretch as the fix spreads */
-.moving .hero.holds{height:calc(var(--pin) + 55vh)}
+/* While scrolling: the opening holds still for a short stretch as the contract fills in */
+.moving .hero.holds{height:calc(var(--pin) + 38vh)}
 .moving .hero.holds .pin{position:sticky;top:0}
 /* The last screen holds still in the same way while the wave rises under the words. */
 .moving .ending.holds::after{content:"";display:block;height:45vh}
 .moving .ending.holds .contact{position:sticky;top:var(--bar)}
 
 @media(max-width:900px){
-  .hero-text,.feature .copy,.notes{grid-template-columns:minmax(0,1fr)}
+  .pin{display:block;min-height:0}
+  .hero-text{width:auto;max-width:none;padding-right:var(--edge)}
+  .contract{position:static;width:auto;margin:30px var(--edge) 0}
+  .page{height:auto;padding:26px 22px 24px;font-size:18px}
+  .note{max-width:none;padding:16px var(--edge) 28px;box-sizing:border-box}
+  .rescue .compare{height:220px}
+  .feature .copy,.notes{grid-template-columns:minmax(0,1fr)}
   .job>header{position:static}
   .cover{aspect-ratio:auto;max-width:420px;gap:18px;clip-path:polygon(0 0,calc(100% - 48px) 0,100% 48px,100% 100%,0 100%)}
   .cover .title{padding-right:32px;font-size:26px}
-  .finding,.job,.paper,.project,.flip,.panel,.about,.more{grid-template-columns:minmax(0,1fr)}
+  .finding,.job,.paper,.project,.flip,.panel,.about,.more,.rescue{grid-template-columns:minmax(0,1fr)}
   .flip .copy{order:0}
   .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
   .controls p,.controls button{grid-column:1/-1}
@@ -290,17 +317,15 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
   .clock-row{margin:20px 0 18px}
   .work>h2,.projects>h2{margin-bottom:26px}
   .more{margin-top:44px;padding-top:32px;gap:30px}
-  .about{gap:24px;padding-top:36px}
+  .about{gap:28px}
   .finding{gap:28px}
   .paper{gap:18px}
   .paper a{padding-block:9px}
   .projects>article+article{margin-top:20px}
   .top{position:absolute;flex-wrap:wrap;height:auto;padding-top:8px;gap:0 16px}
   .top nav{width:100%;margin:0;justify-content:space-between}
-  .pin{padding-top:112px;min-height:0;grid-template-rows:auto 230px auto}
+  .pin{padding-top:112px}
   .hero-text p,.lead,.contact p,.steps p{font-size:18px}
-  .story{display:block}
-  .story p{margin-top:14px}
   .results>div:not(.etl){grid-template-columns:minmax(0,1fr)}
   .clock-row{grid-template-columns:minmax(0,1fr) auto;justify-content:start;gap:20px;max-width:370px}
   .strip{width:70vw}
@@ -317,12 +342,16 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
   :root{--bar:0px}
   .top{position:absolute;flex-wrap:nowrap;height:60px;padding-top:0}
   .top nav{width:auto;margin-left:auto}
-  .pin{padding-top:72px;min-height:0;grid-template-rows:auto 220px auto}
+  .pin{display:block;padding-top:72px;min-height:0}
+  .hero-text{width:auto;max-width:none;padding-right:var(--edge)}
+  .contract{position:static;width:auto;margin:30px var(--edge) 0}
+  .page{height:auto;padding-bottom:24px;font-size:18px}
   .stage{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px}
   .stage .sheet{order:0;width:min(100%,88vh)}
   .moving .stage:not(.held) .sheet{top:28px;margin:0;padding:0;background:none}
   .moving .stage:not(.held) .steps>div{min-height:90vh}
 }
+@media(max-width:400px){.actions{column-gap:14px}}
 @media(max-width:340px){
   .jugaad{font-size:1.55em}
   .say{font-size:17px}
@@ -340,8 +369,8 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 /* Printing or saving as PDF: words and proof only, on white. */
 @media print{
-  .top,.skip,.compare,.story,.bar,.controls,.bytes,.notes,.redact,.phones,#copy,.finale,.colophon{display:none!important}
-  .hero,.research,.contact,.feature,.panel,.cover{background:none;color:#000;padding-block:20px}
+  .top,.skip,.compare,.contract,.note,#play,.bar,.controls,.bytes,.notes,.redact,.phones,#copy,.finale,.colophon{display:none!important}
+  .hero,.research,.contact,.feature,.panel,.rescue,.about,.cover{background:none;color:#000;padding-block:20px}
   .feature,.panel{padding-inline:0}
   .hero,.moving .hero.holds,.pin{display:block;height:auto;min-height:0;padding-top:0}
   .hero .button{background:none;color:#000;padding:0;min-height:0;text-decoration:underline}

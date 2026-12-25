@@ -7,7 +7,7 @@
 const clamp = (n, low = 0, high = 1) => Math.min(high, Math.max(low, n));
 const QUIET = 0.125892535; // Chrome's measured channel level, about -18 dB
 
-/* 1. Opening: drag the handle to compare, scroll to spread the fix, press to hear it. */
+/* 1. Chrome fix: drag the handle to compare, scroll to spread the fix, press to hear it. */
 const compare = {
   box: document.getElementById('compare'),
   input: document.getElementById('cut'),
@@ -105,6 +105,7 @@ compare.input.addEventListener('input', () => {
   const deep = [...document.querySelectorAll('.phones, .window')];
   const hero = document.getElementById('top'), pin = hero.querySelector('.pin');
   const after = document.getElementById('after');
+  const blanks = [...document.querySelectorAll('#contract .blank')];
   const track = document.getElementById('track'), stage = document.getElementById('stage'), steps = [...stage.querySelectorAll('.steps > div')], sheet = stage.querySelector('.sheet');
   const lines = [...document.querySelectorAll('#call dl > div')];
   const finale = document.getElementById('finale'), ending = document.getElementById('ending'), contact = document.getElementById('contact');
@@ -146,14 +147,19 @@ compare.input.addEventListener('input', () => {
     if (calm.matches) {
       compare.scrolled = 0; compare.draw();
       after.style.removeProperty('--m');
+      blanks.forEach((el) => el.style.removeProperty('--f'));
       stage.dataset.step = 3; finale.style.removeProperty('--loud');
       lines.forEach((l) => l.classList.remove('wait'));
       return;
     }
 
+    // The contract fills itself in. Two blanks are done at the start, so it makes sense before anyone scrolls.
+    const done = 2 + (blanks.length - 2) * clamp(hero.classList.contains('holds') ? scrollY / (view * .34) : (scrollY - view * .15) / (view * .75));
+    blanks.forEach((el, i) => el.style.setProperty('--f', clamp(done - i).toFixed(3)));
+
     // The fix spreads from the handle to the start of the sound.
     const box = compare.box.getBoundingClientRect();
-    compare.scrolled = ease(hero.classList.contains('holds') ? clamp(scrollY / (view * .5)) : clamp((view * .42 - box.top) / (view * .4)));
+    compare.scrolled = ease(clamp((view * .42 - box.top) / (view * .4)));
     compare.draw();
 
     // The job shrinks from 3 hours to 15 minutes.
@@ -171,8 +177,8 @@ compare.input.addEventListener('input', () => {
     let step = 1;
     if (stage.classList.contains('held')) {
       const t = track.getBoundingClientRect(), room = t.height - stage.offsetHeight;
-      const done = (parseFloat(stage.style.getPropertyValue('--top')) - t.top) / room;
-      step = done < .3 ? 1 : done < .65 ? 2 : 3;
+      const past = (parseFloat(stage.style.getPropertyValue('--top')) - t.top) / room;
+      step = past < .3 ? 1 : past < .65 ? 2 : 3;
     } else {
       const top = beside ? 0 : sheet.getBoundingClientRect().bottom;
       const line = top + (view - top) * .8;
