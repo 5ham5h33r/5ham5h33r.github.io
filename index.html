@@ -28,6 +28,7 @@
     <a href="#work">Work</a>
     <a href="#research">Research</a>
     <a href="#projects">Projects</a>
+    <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -55,12 +56,12 @@
         <p class="stamp">Sample</p>
         <p class="heading">Services Agreement</p>
         <p>This agreement starts on <span class="blank"><b>1 March 2027</b></span> between <span class="blank"><b>Paper Kite Ltd</b></span> and <span class="blank"><b>Nine Mango Trees Ltd</b></span>.</p>
-        <p><b class="n">1. Services.</b> Paper Kite will provide <span class="blank"><b>kite repairs</b></span> for <span class="blank"><b>twelve months</b></span>.</p>
-        <p><b class="n">2. Fees.</b> Nine Mango Trees will pay <span class="blank"><b>$4,800 a month</b></span> within <span class="blank"><b>30 days</b></span> of each invoice.</p>
+        <p class="wide"><b class="n">1. Services.</b> Paper Kite will provide <span class="blank"><b>kite repairs</b></span> for <span class="blank"><b>twelve months</b></span>.</p>
+        <p><b class="n"><span class="wide">2. </span>Fees.</b> Nine Mango Trees will pay <span class="blank"><b>$4,800 a month</b></span> within <span class="blank"><b>30 days</b></span> of each invoice.</p>
         <p class="similar">Similar contracts: $4,500 to $5,200 a month</p>
-        <p><b class="n">3. Ending early.</b> Either side may end this agreement with <span class="blank"><b>60 days</b></span> of written notice.</p>
-        <p><b class="n">4. Law.</b> The law of <span class="blank"><b>California</b></span> applies.</p>
-        <div class="sign"><span>For Paper Kite Ltd</span><span>For Nine Mango Trees Ltd</span></div>
+        <p class="wide"><b class="n">3. Ending early.</b> Either side may end this agreement with <span class="blank"><b>60 days</b></span> of written notice.</p>
+        <p class="wide"><b class="n">4. Law.</b> The law of <span class="blank"><b>California</b></span> applies.</p>
+        <div class="sign wide"><span>For Paper Kite Ltd</span><span>For Nine Mango Trees Ltd</span></div>
       </div>
     </div>
 
@@ -74,7 +75,7 @@
   <article class="job">
     <header>
       <h3>Centific</h3>
-      <p>AI Research Intern<br>May to December 2026<br>Remote, US</p>
+      <p>AI Research Intern<br>May to December 2026<span class="place">Remote, US</span></p>
     </header>
     <div class="results">
       <div>
@@ -95,7 +96,7 @@
   <article class="job">
     <header>
       <h3>ION Group</h3>
-      <p>Data Scientist, Leadership Development Program<br>January 2024 to July 2025<br>Mumbai</p>
+      <p>Data Scientist, Leadership Development Program<br>January 2024 to July 2025<span class="place">Mumbai</span></p>
     </header>
     <div class="results">
       <div class="etl">
@@ -130,7 +131,7 @@
   <article class="job small">
     <header>
       <h3>rFund.ai</h3>
-      <p>Software Development Intern<br>December 2022 to June 2023<br>Remote, India</p>
+      <p>Software Development Intern<br>December 2022 to June 2023<span class="place">Remote, India</span></p>
     </header>
     <div class="results">
       <p>I loaded 10,000+ order-book records into MongoDB, built a dashboard for 15+ trading metrics, and wrote Slack bots that cut operational delays by 40%.</p>
@@ -148,6 +149,7 @@
 
 <section class="research" id="research">
   <div class="wrap">
+    <p class="section-name">Research</p>
     <div class="finding">
       <div>
         <h2>The best AI model got 80% of health tasks right. Only 18% were fit to hand over.</h2>
@@ -186,7 +188,7 @@
     <div class="copy">
       <h3>GiveMeVoice makes the phone call for you</h3>
       <p>You say what you need. It talks to whoever answers and shows the call in your language as it happens.</p>
-      <p>The sound goes to the AI model and back without being converted, and the transcript travels separately, so the page can’t hold up the call.</p>
+      <p data-fold="How it works">The sound goes to the AI model and back without being converted, and the transcript travels separately, so the page can’t hold up the call.</p>
       <p><a href="https://drive.google.com/file/d/1ycTWV5zDU4iZj2_g7Y_bovpN3GTDRUfs/view?usp=sharing">Watch it make a real call</a></p>
       <p class="made">Node.js, WebSockets, Twilio, OpenAI Realtime. <a href="https://github.com/5ham5h33r/GiveMeVoice">Code</a></p>
     </div>
@@ -213,7 +215,7 @@
         <output id="display" for="vol">Volume 24</output>
         <div class="strip"><span class="leds" aria-hidden="true"><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><input id="vol" type="range" min="0" max="100" value="24" aria-label="Soundbar volume"><span class="knob" aria-hidden="true"></span></div>
       </div>
-      <div class="controls">
+      <div class="controls" data-fold="More controls, and the real bytes">
         <p>Drag the lights to change the volume.</p>
         <label for="source">Input <select id="source"><option value="1">HDMI eARC</option><option value="2">Optical</option><option value="3">AUX</option><option value="4">USB</option><option value="5">Bluetooth</option></select></label>
         <label for="mode">Sound <select id="mode"><option value="6">Standard</option><option value="3">Movie</option><option value="1">Music</option><option value="2">Voice</option><option value="4">Game</option><option value="5">Sports</option></select></label>
@@ -289,6 +291,7 @@
 <section class="about wrap" id="about">
   <div class="window"><img src="images/lake.jpg" width="1079" height="618" loading="lazy" alt="Shamsheer in a blue hoodie, seen from behind, looking across a green lake with mountains around it."></div>
   <div>
+    <p class="section-name">About me</p>
     <h2><span class="entry"><span class="jugaad" lang="hi">जुगाड़</span> <span class="say">joo-GAAD, noun</span></span> <span class="keep">Jugaad. Hindi for</span> <span class="keep">“hold on, I’ll</span> <span class="keep">make it work.”</span></h2>
     <p>I like putting my own software on devices that didn’t come with it: phones, handheld consoles, even a Kindle.</p>
     <p>I moved from Mumbai to Los Angeles in 2025 for my master’s. Before that I was at ION Group, where my team took third prize at the company hackathon.</p>

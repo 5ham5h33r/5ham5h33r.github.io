@@ -111,7 +111,8 @@ compare.input.addEventListener('input', () => {
   const finale = document.getElementById('finale'), ending = document.getElementById('ending'), contact = document.getElementById('contact');
   const bar = document.querySelector('.top'), links = [...bar.querySelectorAll('nav a')];
   const sections = links.map((a) => document.querySelector(a.hash));
-  let waiting = false, size = '', beside = true;
+  const phone = matchMedia('(max-width:700px)');
+  let waiting = false, size = '', beside = true, shown = blanks;
 
   const ease = (n) => n * n * (3 - 2 * n);
 
@@ -122,10 +123,12 @@ compare.input.addEventListener('input', () => {
     beside = getComputedStyle(stage).gridTemplateColumns.split(' ').length > 1;
     root.classList.toggle('moving', !calm.matches);
     // The research drawing and its captions hold still only where they fit on one screen together.
-    const free = innerHeight - bar.offsetHeight * (getComputedStyle(bar).position === 'fixed');
+    const fixed = getComputedStyle(bar).position === 'fixed';
+    const free = innerHeight - (fixed ? (phone.matches ? 48 : bar.offsetHeight) : 0);
+    shown = blanks.filter((el) => el.offsetParent);
     stage.classList.add('held');
     const spare = free - stage.offsetHeight;
-    stage.classList.toggle('held', !calm.matches && spare > 32);
+    stage.classList.toggle('held', !calm.matches && !phone.matches && spare > 32);
     stage.style.setProperty('--top', `${innerHeight - free + spare / 2}px`);
     ending.classList.toggle('holds', !calm.matches && contact.offsetHeight <= free + 1);
     hero.classList.remove('holds');
@@ -138,7 +141,9 @@ compare.input.addEventListener('input', () => {
     measure();
     const view = innerHeight;
 
-    bar.classList.toggle('past', scrollY > hero.offsetHeight - 80);
+    // On phones the name scrolls away and the four links stay at the top.
+    bar.style.setProperty('--lift', `${-Math.min(Math.max(scrollY, 0), 46)}px`);
+    bar.classList.toggle('past', scrollY > hero.offsetHeight - (phone.matches ? 48 : 80));
     let current = -1;
     sections.forEach((s, i) => { if (s.getBoundingClientRect().top < view * .4) current = i; });
     if (scrollY + view > root.scrollHeight - 4) current = links.length - 1;
@@ -154,8 +159,8 @@ compare.input.addEventListener('input', () => {
     }
 
     // The contract fills itself in. Two blanks are done at the start, so it makes sense before anyone scrolls.
-    const done = 2 + (blanks.length - 2) * clamp(hero.classList.contains('holds') ? scrollY / (view * .34) : (scrollY - view * .15) / (view * .75));
-    blanks.forEach((el, i) => el.style.setProperty('--f', clamp(done - i).toFixed(3)));
+    const done = 2 + (shown.length - 2) * clamp(hero.classList.contains('holds') ? scrollY / (view * .34) : (scrollY - view * .03) / (view * .35));
+    shown.forEach((el, i) => el.style.setProperty('--f', clamp(done - i).toFixed(3)));
 
     // The fix spreads from the handle to the start of the sound.
     const box = compare.box.getBoundingClientRect();
@@ -175,7 +180,8 @@ compare.input.addEventListener('input', () => {
 
     // One caption at a time. Words and drawing always agree.
     let step = 1;
-    if (stage.classList.contains('held')) {
+    if (phone.matches) step = 3; // on phones the finished drawing sits above its three captions
+    else if (stage.classList.contains('held')) {
       const t = track.getBoundingClientRect(), room = t.height - stage.offsetHeight;
       const past = (parseFloat(stage.style.getPropertyValue('--top')) - t.top) / room;
       step = past < .3 ? 1 : past < .65 ? 2 : 3;
@@ -186,7 +192,7 @@ compare.input.addEventListener('input', () => {
     }
     stage.dataset.step = step;
 
-    lines.forEach((l) => l.classList.toggle('wait', l.getBoundingClientRect().top > view * .78));
+    lines.forEach((l) => l.classList.toggle('wait', !phone.matches && l.getBoundingClientRect().top > view * .78));
 
     // The page ends at full volume. The wave starts to rise once all of it is on screen.
     const left = root.scrollHeight - view - scrollY;
@@ -201,6 +207,51 @@ compare.input.addEventListener('input', () => {
   name();
   document.fonts?.ready.then(() => { size = ''; ask(); });
   draw();
+}
+
+/* On phones, results and extra detail fold under their headings. Everything stays open elsewhere, and without this script. */
+{
+  const phone = matchMedia('(max-width:700px)');
+  const folds = [];
+  const make = (parts, button, open) => {
+    const id = parts[0].id ||= `fold-${folds.length + 1}`;
+    button.type = 'button';
+    button.setAttribute('aria-controls', id);
+    const set = (on) => {
+      button.setAttribute('aria-expanded', on);
+      parts.forEach((el) => el.classList.toggle('folded', !on));
+    };
+    button.addEventListener('click', () => { set(button.getAttribute('aria-expanded') !== 'true'); dispatchEvent(new Event('resize')); });
+    folds.push({ parts, button, set, open });
+  };
+  document.querySelectorAll('.results > div:not(.etl)').forEach((row, i) => {
+    const title = row.querySelector('h4'), button = document.createElement('button');
+    button.className = 'opener';
+    make([row.querySelector('p')], button, i === 0);
+    folds.at(-1).title = title;
+  });
+  document.querySelectorAll('[data-fold]').forEach((el) => {
+    const button = document.createElement('button');
+    button.className = 'opener more-of';
+    button.textContent = el.dataset.fold;
+    const parts = el.matches('.controls') ? [...el.querySelectorAll('label, button'), ...el.parentElement.querySelectorAll('.bytes, .notes')] : [el];
+    make(parts, button, false);
+    folds.at(-1).place = () => (el.matches('.controls') ? el.firstElementChild.after(button) : el.before(button));
+  });
+  const arrange = () => folds.forEach((f) => {
+    if (phone.matches) {
+      if (f.title) { f.button.append(...f.title.childNodes); f.title.append(f.button); } else f.place();
+      f.set(f.open);
+    } else {
+      if (f.title && f.button.isConnected) f.title.replaceChildren(...f.button.childNodes);
+      f.button.remove();
+      f.set(true);
+    }
+  });
+  arrange();
+  phone.addEventListener('change', arrange);
+  document.querySelector('.top').classList.add('stick');
+  dispatchEvent(new Event('resize'));
 }
 
 /* 3. Soundbar remote. frame() follows public/protocol.js in tcl-soundbar-control. */
