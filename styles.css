@@ -388,8 +388,9 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
   .hero-text p{font-size:17px}
   .hero-text .proof{font-size:18px;line-height:1.4}
   .hero-text p+p{margin-top:10px}
-  .actions,.hero-text .actions{gap:4px 15px;margin-top:14px}
-  .actions .button{padding-inline:16px}
+  /* The four links scale with the screen, so they share one line on every phone. */
+  .hero-text .actions,.contact .actions{gap:4px clamp(7px,3.2vw,15px);margin-top:14px;font-size:clamp(14.5px,4.05vw,17px)}
+  .actions .button{padding-inline:clamp(8px,3.4vw,16px)}
   .hero-text .role{margin-bottom:8px;font-size:19px}
   .quote{margin-top:16px;padding:0 0 0 14px;border:0;border-left:4px solid var(--yellow)}
   .quote blockquote{font-size:19px}
@@ -476,7 +477,7 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
   .moving .stage:not(.held) .sheet{top:28px;margin:0;padding:0;background:none}
   .moving .stage:not(.held) .steps>div{min-height:90vh}
 }
-@media(max-width:380px){.actions,.hero-text .actions{column-gap:11px;font-size:16px}.actions .button{padding-inline:13px}.top nav a{font-size:16px}}
+@media(max-width:380px){.top nav a{font-size:16px}}
 @media(max-width:340px){
   .jugaad{font-size:1.55em}
   .say{font-size:17px}
