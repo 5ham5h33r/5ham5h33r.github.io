@@ -267,16 +267,22 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
 .open-up summary:hover h4{text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.18em}
 .smaller{margin-top:clamp(44px,5vw,72px)}
 .smaller>h3{margin-bottom:20px}
-.smaller .open-up{border-top:1px solid var(--rule)}
-.smaller .open-up:last-child{border-bottom:1px solid var(--rule)}
-.smaller summary{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:baseline}
-.smaller summary span{color:var(--teal-soft);font-size:17px}
-.smaller .project{padding:8px 0 36px;align-items:start}
-.smaller .rescue{margin:8px 0 36px}
-.smaller .phones{height:clamp(400px,60vh,520px)}
-.smaller ul{margin:4px 0 30px;padding:0;list-style:none;display:grid;gap:14px}
-.smaller li{max-width:64ch}
-.smaller li a{font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,4vw,56px)}
+.pair h4{margin:20px 0 8px}
+.pair p{max-width:54ch;font-size:17px;line-height:1.45}
+.pair p+p{margin-top:.5em}
+.pair p a,.pair li a{font-weight:600}
+.pair .phones,.pair .rescue{height:clamp(230px,34vh,300px);border-radius:18px}
+.pair .phones img{top:24px;width:min(210px,38%);border-width:7px;border-radius:28px}
+.pair .phones img+img{top:52px}
+.pair .rescue{position:relative;display:block}
+.pair .rescue .compare{height:100%}
+.pair .rescue .button{position:absolute;left:18px;bottom:18px;z-index:4;min-height:46px;padding-inline:20px}
+.pair .handle b{font-size:19px}
+.lists{margin-top:36px;padding-top:28px;border-top:1px solid var(--rule)}
+.lists h4{margin:0 0 12px}
+.lists ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.lists li{max-width:56ch;font-size:17px;line-height:1.45}
 .study{grid-column:1/-1;border-top:1px solid #41787f}
 .study summary{padding-bottom:0}
 .study summary::before,.study summary::after{top:calc(50% + 10px)}
@@ -326,13 +332,15 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
   .contract{position:static;width:auto;margin:30px var(--edge) 0}
   .page{height:auto;padding:26px 22px 24px;font-size:18px}
   .note{max-width:none;padding:16px var(--edge) 28px;box-sizing:border-box}
-  .rescue .compare{height:220px}
   .feature .copy,.notes{grid-template-columns:minmax(0,1fr)}
   .job>header{position:static}
   .cover{aspect-ratio:auto;max-width:420px;gap:18px;clip-path:polygon(0 0,calc(100% - 48px) 0,100% 48px,100% 100%,0 100%)}
   .cover .title{padding-right:32px;font-size:26px}
   .finding,.job,.paper,.project,.flip,.panel,.about,.rescue{grid-template-columns:minmax(0,1fr)}
   .flip .copy{order:0}
+  .pair .rescue{height:auto;overflow:visible;background:none}
+  .pair .rescue .button{position:static;margin-top:14px;background:var(--teal);color:#fff}
+  .pair .rescue .compare{height:clamp(230px,34vh,300px);overflow:hidden;border-radius:18px;background:var(--teal)}
   .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
   .controls p,.controls button{grid-column:1/-1}
   .stage{grid-template-columns:minmax(0,1fr);gap:24px}
@@ -381,10 +389,13 @@ mark{padding:2px 3px 0;background:var(--yellow);color:inherit;box-decoration-bre
   .quote{margin-top:16px;padding:0 0 0 14px;border:0;border-left:4px solid var(--yellow)}
   .quote blockquote{font-size:19px}
   .job header .quote figcaption{margin-top:6px}
-  .smaller summary{grid-template-columns:minmax(0,1fr);padding-right:40px}
-  .smaller .phones{height:400px}
-  .smaller .project{padding-block:0 28px}
-  .smaller .project:not(.panel) .copy{padding-top:0;border:0}
+  .pair{grid-template-columns:minmax(0,1fr);gap:32px}
+  .pair h4{margin-top:16px}
+  .pair .phones{height:190px}
+  .pair .phones img{left:7%;width:42%}
+  .pair .phones img+img{left:auto;right:7%}
+  .pair .rescue .compare{height:190px}
+  .lists{margin-top:30px;padding-top:24px}
   .study summary{padding-top:18px}
   .study summary h4{font-size:20px}
   .pin{display:flex;flex-direction:column}

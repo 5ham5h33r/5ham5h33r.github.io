@@ -257,52 +257,40 @@
   </article>
 
   <div class="smaller">
-    <h3>Smaller projects</h3>
-    <details class="open-up" id="voicemail">
-      <summary><h4>My Android app turns voicemail into text on the phone</h4><span>Nothing is sent anywhere. Public preview.</span></summary>
-      <div class="project">
-        <div class="copy">
-          <p>It reads the voicemail a Mint Mobile number already has, and the speech recognition runs on the phone. Tap a phrase to hear it.</p>
-          <p>Tested on a Galaxy S24 Ultra.</p>
-          <p class="made">Java, Android, Whisper, sherpa-onnx. <a href="https://github.com/5ham5h33r/visual-voicemail">Code and&nbsp;download</a></p>
-        </div>
+    <h3>More projects</h3>
+    <div class="pair">
+      <article id="voicemail">
         <div class="phones">
           <img src="images/voicemail-transcript.webp" width="640" height="1386" loading="lazy" alt="A sample voicemail open in the app, with a player at the top and the transcript below it.">
           <img src="images/voicemail.webp" width="640" height="1386" loading="lazy" alt="The app’s introduction screen, with two sample voicemail phrases shown as text that can be tapped to play.">
         </div>
-      </div>
-    </details>
-    <details class="open-up" id="chrome">
-      <summary><h4>Chrome was stuck at 12.6% volume, so I fixed it</h4><span>Open it to hear the difference.</span></summary>
-      <div class="rescue">
-        <div class="copy">
-          <p>Windows said it was at 100%. I found two hidden channel levels holding it down, and published <a href="https://github.com/5ham5h33r/chrome-volume-rescue">the script that resets them</a>. The fix held after a restart.</p>
-          <button class="button" id="play" type="button">Hear the difference</button>
-        </div>
-        <div class="compare" id="compare">
+        <h4>My Android app turns voicemail into text on the phone</h4>
+        <p>It reads the voicemail a Mint Mobile number already has and sends nothing anywhere. Tap a phrase to hear it. Public preview, tested on a Galaxy S24 Ultra.</p>
+        <p class="made">Java, Android, Whisper, sherpa-onnx. <a href="https://github.com/5ham5h33r/visual-voicemail">Code and&nbsp;download</a></p>
+      </article>
+      <article id="chrome">
+        <div class="rescue"><div class="compare" id="compare">
           <svg class="before" viewBox="0 -400 1440 800" preserveAspectRatio="none" aria-hidden="true"><use href="#sound"/></svg>
           <svg class="after" viewBox="0 -400 1440 800" preserveAspectRatio="none" aria-hidden="true"><use href="#sound"/></svg>
           <span class="playhead" aria-hidden="true"></span>
           <input id="cut" type="range" min="0" max="100" value="50" aria-label="Compare the sound before and after my fix" aria-valuetext="Left half at 12.6% volume, right half at 100%">
           <span class="handle" aria-hidden="true"><b class="low">12.6% volume</b><b class="full">100%</b><i><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6zM15 6l6 6-6 6z"/></svg></i></span>
-        </div>
-      </div>
-    </details>
-    <details class="open-up">
-      <summary><h4>Three more of my own</h4><span>UmbraCam, USC Seat Watch and G14 BIOS Changelog.</span></summary>
-      <ul>
+        </div><button class="button" id="play" type="button">Hear the difference</button></div>
+        <h4>Chrome was stuck at 12.6% volume, so I fixed it</h4>
+        <p>Windows said it was at 100%. I found two hidden channel levels holding it down, and published <a href="https://github.com/5ham5h33r/chrome-volume-rescue">the script that resets them</a>. The fix held after a restart.</p>
+      </article>
+    </div>
+    <div class="pair lists">
+      <div><h4>Also built by me</h4><ul>
         <li><a href="https://github.com/5ham5h33r/UmbraCam">UmbraCam</a> turns a laptop’s infrared face-login sensor into an ordinary webcam. It runs on Windows and <a href="https://github.com/5ham5h33r/UmbraCam-Linux">Linux</a>.</li>
         <li><a href="https://github.com/5ham5h33r/usc-seat-watch">USC Seat Watch</a> checks full USC classes for open seats about every 30 seconds.</li>
         <li><a href="https://github.com/5ham5h33r/g14-bios-changelog">G14 BIOS Changelog</a> explains what changed between an ASUS laptop’s firmware versions.</li>
-      </ul>
-    </details>
-    <details class="open-up">
-      <summary><h4>Two fixes to other people’s projects</h4><span>rogcontrol, merged. G-Helper, submitted.</span></summary>
-      <ul>
+      </ul></div>
+      <div><h4>Fixes to other people’s projects</h4><ul>
         <li><a href="https://github.com/D0minatorX/rogcontrol/pull/3">rogcontrol, merged.</a> ASUS laptops on Linux rejected negative voltage offsets. I fixed the encoding and checked it on real hardware.</li>
         <li><a href="https://github.com/seerge/g-helper/pull/6257">G-Helper, submitted.</a> An option to start the laptop in the performance mode you choose.</li>
-      </ul>
-    </details>
+      </ul></div>
+    </div>
   </div>
 </section>
 
