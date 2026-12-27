@@ -115,9 +115,35 @@ compare.input.addEventListener('input', () => {
 
   const ease = (n) => n * n * (3 - 2 * n);
 
+  /* Drawings glide to where the scroll puts them instead of moving in steps with the
+     mouse wheel. The page itself scrolls normally. A drawing starts in the same frame
+     as the scroll and settles about half a second after it stops. */
+  const GLIDE = .12; // seconds to cover about two thirds of the distance. Higher is slower
+  const gliding = new Map();
+  let ticking = 0, last = 0, lastY = scrollY;
+  const glide = (key, to, near, show) => {
+    const g = gliding.get(key);
+    if (g) { g.to = to; g.show = show; return; }
+    gliding.set(key, { at: to, to, near, show });
+    show(to);
+  };
+  const tick = (time) => {
+    const part = 1 - Math.exp(-Math.min(Math.max(time - last, 0), 64) / 1000 / GLIDE);
+    last = time;
+    let busy = false;
+    gliding.forEach((g) => {
+      if (g.at === g.to) return;
+      g.at += (g.to - g.at) * part;
+      if (Math.abs(g.to - g.at) < g.near) g.at = g.to; else busy = true;
+      g.show(g.at);
+    });
+    ticking = busy ? requestAnimationFrame(tick) : 0;
+  };
+
   const measure = () => {
     const now = `${innerWidth}x${innerWidth < 700 ? '' : innerHeight}${calm.matches}`;
     if (now === size) return;
+    gliding.clear(); // a new size or motion setting shows the right position at once
     size = now;
     beside = getComputedStyle(stage).gridTemplateColumns.split(' ').length > 1;
     root.classList.toggle('moving', !calm.matches);
@@ -139,6 +165,8 @@ compare.input.addEventListener('input', () => {
     waiting = false;
     measure();
     const view = innerHeight;
+    if (Math.abs(scrollY - lastY) > view) gliding.clear(); // so does a jump, such as a reload partway down
+    lastY = scrollY;
 
     // On phones the name scrolls away and the four links stay at the top.
     bar.style.setProperty('--lift', `${-Math.min(Math.max(scrollY, 0), 46)}px`);
@@ -158,17 +186,18 @@ compare.input.addEventListener('input', () => {
 
     // The contract fills itself in. Two blanks are done at the start, so it makes sense before anyone scrolls.
     const done = 2 + (shown.length - 2) * clamp(hero.classList.contains('holds') ? scrollY / (view * .34) : (scrollY - view * .03) / (view * .35));
-    shown.forEach((el, i) => el.style.setProperty('--f', clamp(done - i).toFixed(3)));
+    glide('contract', done, .002, (v) => shown.forEach((el, i) => el.style.setProperty('--f', clamp(v - i).toFixed(3))));
 
     // The job shrinks from 3 hours to 15 minutes.
     const dial = after.getBoundingClientRect();
     const minutes = 180 - 165 * ease(clamp((view * .92 - dial.top - dial.height * .35) / (view * .34)));
-    after.style.setProperty('--m', minutes.toFixed(2));
+    glide('job', minutes, .05, (v) => after.style.setProperty('--m', v.toFixed(2)));
 
     // Small depth: nearer things pass slightly faster than things behind them.
     deep.forEach((el) => {
       const r = el.getBoundingClientRect();
-      if (r.bottom > -100 && r.top < view + 100) el.style.setProperty('--d', clamp((view / 2 - r.top - r.height / 2) / (view / 2 + r.height / 2), -1, 1).toFixed(3));
+      if (r.bottom < -100 || r.top > view + 100) { gliding.delete(el); return; }
+      glide(el, clamp((view / 2 - r.top - r.height / 2) / (view / 2 + r.height / 2), -1, 1), .001, (v) => el.style.setProperty('--d', v.toFixed(4)));
     });
 
     // One caption at a time. Words and drawing always agree.
@@ -190,8 +219,12 @@ compare.input.addEventListener('input', () => {
     // The page ends at full volume. The wave starts to rise once all of it is on screen.
     const left = root.scrollHeight - view - scrollY;
     const loud = QUIET + (1 - QUIET) * ease(clamp(1 - left / (ending.classList.contains('holds') ? view * .42 : finale.offsetHeight + 40)));
-    finale.style.setProperty('--loud', loud.toFixed(4));
-    contact.style.setProperty('--weight', Math.round(250 + 550 * loud));
+    glide('ending', loud, .0005, (v) => {
+      finale.style.setProperty('--loud', v.toFixed(4));
+      contact.style.setProperty('--weight', Math.round(250 + 550 * v));
+    });
+
+    if (!ticking) { last = performance.now() - 16; tick(last + 16); }
   };
   const ask = () => { if (!waiting) { waiting = true; requestAnimationFrame(draw); } };
   addEventListener('scroll', ask, { passive: true });
